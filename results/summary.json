@@ -1,0 +1,2502 @@
+{
+ "beam_check": [
+  {
+   "axis": "x",
+   "bc": "cantilever",
+   "fe_hz": 1.119182,
+   "exact_hz": 1.119182,
+   "err_pct": 8e-06
+  },
+  {
+   "axis": "x",
+   "bc": "free-free",
+   "fe_hz": 7.121639,
+   "exact_hz": 7.121639,
+   "err_pct": 3e-06
+  },
+  {
+   "axis": "y",
+   "bc": "cantilever",
+   "fe_hz": 1.119182,
+   "exact_hz": 1.119182,
+   "err_pct": 8e-06
+  },
+  {
+   "axis": "y",
+   "bc": "free-free",
+   "fe_hz": 7.121639,
+   "exact_hz": 7.121639,
+   "err_pct": 3e-06
+  },
+  {
+   "axis": "z",
+   "bc": "cantilever",
+   "fe_hz": 1.119182,
+   "exact_hz": 1.119182,
+   "err_pct": 8e-06
+  },
+  {
+   "axis": "z",
+   "bc": "free-free",
+   "fe_hz": 7.121639,
+   "exact_hz": 7.121639,
+   "err_pct": 3e-06
+  }
+ ],
+ "airframes": {
+  "G19": {
+   "mass_kg": 7351.601843,
+   "wing_axis_x": 7.327,
+   "cg_x": 7.868529,
+   "np_x": 8.113868,
+   "static_margin": 0.15027,
+   "elastic_modes": [
+    {
+     "f_hz": 5.513574,
+     "name": "symmetric wing bending"
+    },
+    {
+     "f_hz": 6.965227,
+     "name": "tailplane roll"
+    },
+    {
+     "f_hz": 8.633908,
+     "name": "fin torsion"
+    },
+    {
+     "f_hz": 9.025951,
+     "name": "fuselage vertical bending"
+    },
+    {
+     "f_hz": 9.595645,
+     "name": "fin torsion"
+    },
+    {
+     "f_hz": 10.709594,
+     "name": "antisymmetric wing bending"
+    },
+    {
+     "f_hz": 13.173157,
+     "name": "wing in-plane bending"
+    },
+    {
+     "f_hz": 17.813132,
+     "name": "symmetric wing bending"
+    },
+    {
+     "f_hz": 21.126541,
+     "name": "wing torsion"
+    },
+    {
+     "f_hz": 21.549964,
+     "name": "tailplane roll"
+    }
+   ],
+   "n_elastic_below_60hz": 24,
+   "stations": {
+    "F1": {
+     "x": 1.5,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F2": {
+     "x": 4.0,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F3": {
+     "x": 6.5,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F5": {
+     "x": 10.5,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F6": {
+     "x": 13.0,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F7": {
+     "x": 15.0,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "WB": {
+     "x": 7.327,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "W1": {
+     "x": 7.327,
+     "y": 3.127143,
+     "kind": "wing"
+    },
+    "W2": {
+     "x": 7.327,
+     "y": 5.404286,
+     "kind": "wing"
+    },
+    "W3": {
+     "x": 7.327,
+     "y": 8.250714,
+     "kind": "wing"
+    }
+   },
+   "flight_modes": [
+    {
+     "kind": "longitudinal",
+     "type": "oscillatory",
+     "f_hz": 0.339566,
+     "zeta": 0.561495
+    },
+    {
+     "kind": "longitudinal",
+     "type": "aperiodic",
+     "rate": 0.09569
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 4.802825
+    },
+    {
+     "kind": "lateral",
+     "type": "oscillatory",
+     "f_hz": 0.370445,
+     "zeta": 0.262665
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 0.083317
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 0.005788
+    }
+   ]
+  },
+  "M12": {
+   "mass_kg": 1057.066071,
+   "wing_axis_x": 3.283,
+   "cg_x": 3.491094,
+   "np_x": 3.611385,
+   "static_margin": 0.150138,
+   "elastic_modes": [
+    {
+     "f_hz": 2.4973,
+     "name": "symmetric wing bending"
+    },
+    {
+     "f_hz": 5.222193,
+     "name": "fin bending"
+    },
+    {
+     "f_hz": 5.735302,
+     "name": "antisymmetric wing bending"
+    },
+    {
+     "f_hz": 7.053365,
+     "name": "fuselage vertical bending"
+    },
+    {
+     "f_hz": 9.665871,
+     "name": "wing in-plane bending"
+    },
+    {
+     "f_hz": 10.226032,
+     "name": "symmetric wing bending"
+    },
+    {
+     "f_hz": 11.325457,
+     "name": "fuselage lateral bending"
+    },
+    {
+     "f_hz": 11.81395,
+     "name": "tailplane roll"
+    },
+    {
+     "f_hz": 18.209483,
+     "name": "antisymmetric wing bending"
+    },
+    {
+     "f_hz": 19.208049,
+     "name": "fuselage lateral bending"
+    }
+   ],
+   "n_elastic_below_60hz": 26,
+   "stations": {
+    "F1": {
+     "x": 0.75,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F2": {
+     "x": 2.0,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F4": {
+     "x": 4.5,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "F5": {
+     "x": 6.5,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "WB": {
+     "x": 3.283,
+     "y": 0.0,
+     "kind": "fus"
+    },
+    "W1": {
+     "x": 3.283,
+     "y": 2.3375,
+     "kind": "wing"
+    },
+    "W2": {
+     "x": 3.283,
+     "y": 4.821875,
+     "kind": "wing"
+    },
+    "W3": {
+     "x": 3.283,
+     "y": 7.803125,
+     "kind": "wing"
+    }
+   },
+   "flight_modes": [
+    {
+     "kind": "longitudinal",
+     "type": "aperiodic",
+     "rate": 0.086863
+    },
+    {
+     "kind": "longitudinal",
+     "type": "oscillatory",
+     "f_hz": 0.434907,
+     "zeta": 0.627083
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 6.678275
+    },
+    {
+     "kind": "lateral",
+     "type": "oscillatory",
+     "f_hz": 0.232818,
+     "zeta": 0.363762
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 0.059133
+    },
+    {
+     "kind": "lateral",
+     "type": "aperiodic",
+     "rate": 0.008588
+    }
+   ]
+  }
+ },
+ "station_rms_sigma2": {
+  "G19": {
+   "F1": {
+    "fz_2_100_flex": 0.573263,
+    "fz_2_100_rigid": 0.252739,
+    "roll_rate_flex_deg": 1.129895,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.418552,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.215577,
+    "fz_total_rigid": 1.103928
+   },
+   "F2": {
+    "fz_2_100_flex": 0.405156,
+    "fz_2_100_rigid": 0.23538,
+    "roll_rate_flex_deg": 1.129767,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.416249,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.166854,
+    "fz_total_rigid": 1.124945
+   },
+   "F3": {
+    "fz_2_100_flex": 0.305098,
+    "fz_2_100_rigid": 0.222636,
+    "roll_rate_flex_deg": 1.129443,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.410471,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.159251,
+    "fz_total_rigid": 1.148144
+   },
+   "WB": {
+    "fz_2_100_flex": 0.29191,
+    "fz_2_100_rigid": 0.219582,
+    "roll_rate_flex_deg": 1.12929,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.409349,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.164148,
+    "fz_total_rigid": 1.156277
+   },
+   "F5": {
+    "fz_2_100_flex": 0.302103,
+    "fz_2_100_rigid": 0.213803,
+    "roll_rate_flex_deg": 1.131268,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.414918,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.201421,
+    "fz_total_rigid": 1.189479
+   },
+   "F6": {
+    "fz_2_100_flex": 0.349583,
+    "fz_2_100_rigid": 0.216171,
+    "roll_rate_flex_deg": 1.133448,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.42069,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.243321,
+    "fz_total_rigid": 1.217746
+   },
+   "F7": {
+    "fz_2_100_flex": 0.434675,
+    "fz_2_100_rigid": 0.222357,
+    "roll_rate_flex_deg": 1.135588,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.42344,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.29336,
+    "fz_total_rigid": 1.241605
+   },
+   "W1": {
+    "fz_2_100_flex": 0.415013,
+    "fz_2_100_rigid": 0.280996,
+    "roll_rate_flex_deg": 1.281912,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.410247,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.214095,
+    "fz_total_rigid": 1.193634
+   },
+   "W2": {
+    "fz_2_100_flex": 1.464904,
+    "fz_2_100_rigid": 0.374209,
+    "roll_rate_flex_deg": 1.540363,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.410662,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 1.870142,
+    "fz_total_rigid": 1.264579
+   },
+   "W3": {
+    "fz_2_100_flex": 3.53001,
+    "fz_2_100_rigid": 0.512077,
+    "roll_rate_flex_deg": 1.712547,
+    "roll_rate_rigid_deg": 1.122291,
+    "pitch_rate_flex_deg": 0.410945,
+    "pitch_rate_rigid_deg": 0.407438,
+    "fz_total_flex": 3.734232,
+    "fz_total_rigid": 1.395736
+   }
+  },
+  "M12": {
+   "F1": {
+    "fz_2_100_flex": 0.407766,
+    "fz_2_100_rigid": 0.248308,
+    "roll_rate_flex_deg": 1.552255,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.998943,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.252836,
+    "fz_total_rigid": 1.210906
+   },
+   "F2": {
+    "fz_2_100_flex": 0.253797,
+    "fz_2_100_rigid": 0.220404,
+    "roll_rate_flex_deg": 1.552106,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.994053,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.224171,
+    "fz_total_rigid": 1.22206
+   },
+   "WB": {
+    "fz_2_100_flex": 0.253441,
+    "fz_2_100_rigid": 0.196837,
+    "roll_rate_flex_deg": 1.551832,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.984835,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.2392,
+    "fz_total_rigid": 1.236539
+   },
+   "F4": {
+    "fz_2_100_flex": 0.318039,
+    "fz_2_100_rigid": 0.181051,
+    "roll_rate_flex_deg": 1.55195,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.979182,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.271009,
+    "fz_total_rigid": 1.253014
+   },
+   "F5": {
+    "fz_2_100_flex": 0.265399,
+    "fz_2_100_rigid": 0.173453,
+    "roll_rate_flex_deg": 1.554875,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 1.051263,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.290622,
+    "fz_total_rigid": 1.285605
+   },
+   "W1": {
+    "fz_2_100_flex": 0.357466,
+    "fz_2_100_rigid": 0.235159,
+    "roll_rate_flex_deg": 1.788089,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.987839,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.254693,
+    "fz_total_rigid": 1.260266
+   },
+   "W2": {
+    "fz_2_100_flex": 1.066669,
+    "fz_2_100_rigid": 0.330441,
+    "roll_rate_flex_deg": 2.31881,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.990554,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 1.610218,
+    "fz_total_rigid": 1.334587
+   },
+   "W3": {
+    "fz_2_100_flex": 2.601581,
+    "fz_2_100_rigid": 0.472474,
+    "roll_rate_flex_deg": 2.716421,
+    "roll_rate_rigid_deg": 1.546923,
+    "pitch_rate_flex_deg": 0.994073,
+    "pitch_rate_rigid_deg": 1.016312,
+    "fz_total_flex": 2.94937,
+    "fz_total_rigid": 1.4796
+   }
+  }
+ },
+ "barrett_check": [
+  {
+   "case": "Rb-87, 4 uK",
+   "model_t60_ms": 4.961898,
+   "observed_ms": 5.0
+  },
+  {
+   "case": "K-39, 18 uK",
+   "model_t60_ms": 2.763488,
+   "observed_ms": 2.8
+  }
+ ],
+ "k_eff": 16105755.291454,
+ "sigma_v_mm_s": 16.941246,
+ "budget_T10": {
+  "bare": {
+   "gust: scale factor": 0.562115,
+   "gust: misalignment": 0.194965,
+   "gust: dynamic mismatch": 0.267347,
+   "broadband vibration": 0.572824,
+   "classical-sensor noise": 0.182377,
+   "total": 0.887045
+  },
+  "iso": {
+   "gust: scale factor": 0.576809,
+   "gust: misalignment": 0.203694,
+   "gust: dynamic mismatch": 0.404149,
+   "broadband vibration": 0.088702,
+   "classical-sensor noise": 0.182377,
+   "total": 0.760701
+  }
+ },
+ "budget_T10_value_T": 0.01,
+ "isolator_sweep_T10": {
+  "None": {
+   "gust": 0.652273,
+   "broadband": 0.572824,
+   "total": 0.887045
+  },
+  "50": {
+   "gust": 0.67117,
+   "broadband": 1.063747,
+   "total": 1.27094
+  },
+  "30": {
+   "gust": 0.664122,
+   "broadband": 0.845473,
+   "total": 1.090479
+  },
+  "20": {
+   "gust": 0.67985,
+   "broadband": 0.45062,
+   "total": 0.835772
+  },
+  "10": {
+   "gust": 0.733169,
+   "broadband": 0.088702,
+   "total": 0.760701
+  },
+  "5": {
+   "gust": 0.773654,
+   "broadband": 0.033385,
+   "total": 0.79556
+  },
+  "3": {
+   "gust": 0.697543,
+   "broadband": 0.018716,
+   "total": 0.721234
+  }
+ },
+ "contrast_T10_sigma2": {
+  "G19": 0.629607,
+  "G19_x": 0.675463,
+  "M12": 0.401756,
+  "M12_x": 0.542989
+ },
+ "rate_rms_wb_sigma2_deg": {
+  "G19": [
+   1.142228,
+   0.4138
+  ],
+  "M12": [
+   1.558899,
+   1.014375
+  ]
+ },
+ "tmax_ms": {
+  "G19": {
+   "F1": {
+    "flex_1": 8.656042,
+    "rigid_1": 10.861755,
+    "flex_2": 6.229272,
+    "rigid_2": 7.975867,
+    "flex_4": 4.429236,
+    "rigid_4": 5.719141,
+    "flex_x_2": 8.012305
+   },
+   "F2": {
+    "flex_1": 10.402637,
+    "rigid_1": 11.041516,
+    "flex_2": 7.609058,
+    "rigid_2": 8.131335,
+    "flex_4": 5.4495,
+    "rigid_4": 5.838171,
+    "flex_x_2": 8.51272
+   },
+   "F3": {
+    "flex_1": 10.854468,
+    "rigid_1": 11.155688,
+    "flex_2": 7.980725,
+    "rigid_2": 8.228503,
+    "flex_4": 5.726428,
+    "rigid_4": 5.913477,
+    "flex_x_2": 8.600171
+   },
+   "WB": {
+    "flex_1": 10.72572,
+    "rigid_1": 11.175122,
+    "flex_2": 7.868982,
+    "rigid_2": 8.247937,
+    "flex_4": 5.641406,
+    "rigid_4": 5.928052,
+    "flex_x_2": 8.563733
+   },
+   "F5": {
+    "flex_1": 10.660132,
+    "rigid_1": 11.170264,
+    "flex_2": 7.81554,
+    "rigid_2": 8.245508,
+    "flex_4": 5.60011,
+    "rigid_4": 5.928052,
+    "flex_x_2": 8.434985
+   },
+   "F6": {
+    "flex_1": 10.395349,
+    "rigid_1": 11.075525,
+    "flex_2": 7.604199,
+    "rigid_2": 8.167773,
+    "flex_4": 5.444641,
+    "rigid_4": 5.869751,
+    "flex_x_2": 8.223645
+   },
+   "F7": {
+    "flex_1": 9.158887,
+    "rigid_1": 10.949207,
+    "flex_2": 6.613086,
+    "rigid_2": 8.063318,
+    "flex_4": 4.711023,
+    "rigid_4": 5.792017,
+    "flex_x_2": 7.808252
+   },
+   "W1": {
+    "flex_1": 9.017993,
+    "rigid_1": 10.767017,
+    "flex_2": 6.496484,
+    "rigid_2": 7.902991,
+    "flex_4": 4.623572,
+    "rigid_4": 5.665698,
+    "flex_x_2": 8.043884
+   },
+   "W2": {
+    "flex_1": 5.745862,
+    "rigid_1": 10.135425,
+    "flex_2": 4.079431,
+    "rigid_2": 7.385571,
+    "flex_4": 2.886694,
+    "rigid_4": 5.279456,
+    "flex_x_2": 6.020361
+   },
+   "W3": {
+    "flex_1": 3.71991,
+    "rigid_1": 9.273059,
+    "flex_2": 2.631628,
+    "rigid_2": 6.702966,
+    "flex_4": 1.861572,
+    "rigid_4": 4.774182,
+    "flex_x_2": 4.149878
+   }
+  },
+  "M12": {
+   "F1": {
+    "flex_1": 8.733777,
+    "rigid_1": 9.583997,
+    "flex_2": 6.294861,
+    "rigid_2": 6.960461,
+    "flex_4": 4.482678,
+    "rigid_4": 4.970947,
+    "flex_x_2": 7.084351
+   },
+   "F2": {
+    "flex_1": 9.591284,
+    "rigid_1": 9.618005,
+    "flex_2": 6.96532,
+    "rigid_2": 6.987183,
+    "flex_4": 4.973376,
+    "rigid_4": 4.990381,
+    "flex_x_2": 7.217957
+   },
+   "WB": {
+    "flex_1": 9.285205,
+    "rigid_1": 9.63501,
+    "flex_2": 6.719971,
+    "rigid_2": 6.999329,
+    "flex_4": 4.791187,
+    "rigid_4": 5.000098,
+    "flex_x_2": 7.179089
+   },
+   "F4": {
+    "flex_1": 8.607458,
+    "rigid_1": 9.630151,
+    "flex_2": 6.192834,
+    "rigid_2": 6.996899,
+    "flex_4": 4.404944,
+    "rigid_4": 4.997668,
+    "flex_x_2": 7.079492
+   },
+   "F5": {
+    "flex_1": 9.401807,
+    "rigid_1": 9.583997,
+    "flex_2": 6.81228,
+    "rigid_2": 6.960461,
+    "flex_4": 4.859204,
+    "rigid_4": 4.970947,
+    "flex_x_2": 7.118359
+   },
+   "W1": {
+    "flex_1": 7.907849,
+    "rigid_1": 9.523267,
+    "flex_2": 5.655981,
+    "rigid_2": 6.911877,
+    "flex_4": 4.013843,
+    "rigid_4": 4.934509,
+    "flex_x_2": 7.045483
+   },
+   "W2": {
+    "flex_1": 5.877039,
+    "rigid_1": 9.202612,
+    "flex_2": 4.169312,
+    "rigid_2": 6.659241,
+    "flex_4": 2.949854,
+    "rigid_4": 4.747461,
+    "flex_x_2": 6.280286
+   },
+   "W3": {
+    "flex_1": 4.465674,
+    "rigid_1": 8.670618,
+    "flex_2": 3.161194,
+    "rigid_2": 6.243848,
+    "flex_4": 2.235669,
+    "rigid_4": 4.443811,
+    "flex_x_2": 4.859204
+   }
+  }
+ },
+ "mount_configs_sigma2_ms": {
+  "G19": {
+   "F1": {
+    "rigid mount": 5.102124,
+    "rigid mount + tip-tilt": 5.102124,
+    "10 Hz isolator": 6.229272,
+    "10 Hz isolator + tip-tilt": 6.229272
+   },
+   "WB": {
+    "rigid mount": 5.410632,
+    "rigid mount + tip-tilt": 5.410632,
+    "10 Hz isolator": 7.868982,
+    "10 Hz isolator + tip-tilt": 7.868982
+   },
+   "W3": {
+    "rigid mount": 2.709363,
+    "rigid mount + tip-tilt": 2.709363,
+    "10 Hz isolator": 2.631628,
+    "10 Hz isolator + tip-tilt": 2.631628
+   }
+  },
+  "M12": {
+   "F1": {
+    "rigid mount": 4.905359,
+    "rigid mount + tip-tilt": 4.905359,
+    "10 Hz isolator": 6.294861,
+    "10 Hz isolator + tip-tilt": 6.294861
+   },
+   "WB": {
+    "rigid mount": 4.99281,
+    "rigid mount + tip-tilt": 4.99281,
+    "10 Hz isolator": 6.719971,
+    "10 Hz isolator + tip-tilt": 6.719971
+   },
+   "W3": {
+    "rigid mount": 3.472131,
+    "rigid mount + tip-tilt": 3.472131,
+    "10 Hz isolator": 3.161194,
+    "10 Hz isolator + tip-tilt": 3.161194
+   }
+  }
+ },
+ "criterion_wb_ms": {
+  "G19 sigma=1": {
+   "contrast_only_no_tiptilt": 16.373608,
+   "contrast_only_tiptilt": 39.997571,
+   "eps0.0001_no_tiptilt": 12.9703,
+   "eps0.0001_tiptilt": 12.9703,
+   "eps0.0003_no_tiptilt": 10.72572,
+   "eps0.0003_tiptilt": 10.72572
+  },
+  "G19 sigma=2": {
+   "contrast_only_no_tiptilt": 11.578369,
+   "contrast_only_tiptilt": 39.997571,
+   "eps0.0001_no_tiptilt": 9.800195,
+   "eps0.0001_tiptilt": 9.800195,
+   "eps0.0003_no_tiptilt": 7.868982,
+   "eps0.0003_tiptilt": 7.868982
+  },
+  "G19 sigma=4": {
+   "contrast_only_no_tiptilt": 8.187207,
+   "contrast_only_tiptilt": 36.613696,
+   "eps0.0001_no_tiptilt": 7.108643,
+   "eps0.0001_tiptilt": 7.108643,
+   "eps0.0003_no_tiptilt": 5.641406,
+   "eps0.0003_tiptilt": 5.641406
+  },
+  "M12 sigma=1": {
+   "contrast_only_no_tiptilt": 12.773535,
+   "contrast_only_tiptilt": 39.997571,
+   "eps0.0001_no_tiptilt": 11.826147,
+   "eps0.0001_tiptilt": 11.826147,
+   "eps0.0003_no_tiptilt": 9.285205,
+   "eps0.0003_tiptilt": 9.285205
+  },
+  "M12 sigma=2": {
+   "contrast_only_no_tiptilt": 9.030139,
+   "contrast_only_tiptilt": 39.997571,
+   "eps0.0001_no_tiptilt": 8.760498,
+   "eps0.0001_tiptilt": 8.760498,
+   "eps0.0003_no_tiptilt": 6.719971,
+   "eps0.0003_tiptilt": 6.719971
+  },
+  "M12 sigma=4": {
+   "contrast_only_no_tiptilt": 6.384741,
+   "contrast_only_tiptilt": 28.560901,
+   "eps0.0001_no_tiptilt": 6.299719,
+   "eps0.0001_tiptilt": 6.299719,
+   "eps0.0003_no_tiptilt": 4.791187,
+   "eps0.0003_tiptilt": 4.791187
+  }
+ },
+ "map2_ms": {
+  "rigid_mount": {
+   "0.05 g": 7.652783,
+   "0.1 g": 5.410632,
+   "0.2 g": 1.941736,
+   "0.5 g": 0.780579,
+   "1 g": 0.462354
+  },
+  "isolator_10hz": {
+   "0.05 g": 7.901983,
+   "0.1 g": 7.873504,
+   "0.2 g": 7.76202,
+   "0.5 g": 7.084316,
+   "1 g": 5.646867
+  },
+  "isolator_50hz": {
+   "0.05 g": 6.424134,
+   "0.1 g": 4.514994,
+   "0.2 g": 3.044628,
+   "0.5 g": 1.838863,
+   "1 g": 1.269653
+  }
+ },
+ "isolator_worse_than_rigid_above_hz": {
+  "0.05 g": 25.950652,
+  "0.1 g": 38.895897,
+  "0.2 g": 100.0,
+  "0.5 g": null,
+  "1 g": null
+ },
+ "isolator_best_fn_hz": {
+  "0.05 g": 2.619391,
+  "0.1 g": 2.619391,
+  "0.2 g": 2.619391,
+  "0.5 g": 2.288839,
+  "1 g": 2.0
+ },
+ "map1_selected_ms": {
+  "eps=0.0001, sigma=1": 12.9703,
+  "eps=0.0001, sigma=2": 9.800195,
+  "eps=0.0001, sigma=4": 7.108643,
+  "eps=0.0003, sigma=1": 10.72572,
+  "eps=0.0003, sigma=2": 7.868982,
+  "eps=0.0003, sigma=4": 5.641406,
+  "eps=0.001, sigma=1": 6.671387,
+  "eps=0.001, sigma=2": 4.762036,
+  "eps=0.001, sigma=4": 3.377393
+ },
+ "propeller_tones": {
+  "zone": "aft of propeller",
+  "L0_g2_per_hz": 0.11,
+  "all_zones_L0": {
+   "forward of propeller": 0.035,
+   "within one blade radius of propeller plane": 0.42,
+   "aft of propeller": 0.11
+  },
+  "blades": 4,
+  "rpm_range": [
+   1550.0,
+   1700.0
+  ],
+  "rpm_points": 61,
+  "amplitude_factors": {
+   "MIL-STD-810H": 1.0,
+   "quarter": 0.25
+  },
+  "one_p_hz": [
+   25.833333,
+   28.333333
+  ],
+  "bpf_hz": [
+   103.333333,
+   113.333333
+  ],
+  "tones_full_level": {
+   "1550 rpm": {
+    "f_hz": [
+     103.333333,
+     206.666667,
+     310.0,
+     413.333333
+    ],
+    "peak_g": [
+     1.50753,
+     1.06725,
+     0.87201,
+     0.755555
+    ],
+    "rms_g": [
+     1.065985,
+     0.754659,
+     0.616604,
+     0.534258
+    ]
+   },
+   "1700 rpm": {
+    "f_hz": [
+     113.333333,
+     226.666667,
+     340.0,
+     453.333333
+    ],
+    "peak_g": [
+     1.578791,
+     1.117698,
+     0.91323,
+     0.79127
+    ],
+    "rms_g": [
+     1.116374,
+     0.790332,
+     0.645751,
+     0.559512
+    ]
+   }
+  },
+  "mil_broadband_floor_grms": 2.635811,
+  "sigma_w": 2.0,
+  "broadband_grms": 0.1,
+  "tiptilt": 0.05,
+  "sweep_sigma2_bb0p1": {
+   "MIL-STD-810H": {
+    "rigid_ms": 0.304456,
+    "isolator_ms": {
+     "3 Hz": 8.070605,
+     "4 Hz": 7.878699,
+     "5 Hz": 7.465735,
+     "7 Hz": 3.967688,
+     "10 Hz": 2.833252,
+     "15 Hz": 2.068054,
+     "20 Hz": 1.669666,
+     "30 Hz": 1.222693,
+     "50 Hz": 0.77572,
+     "100 Hz": 0.306885
+    },
+    "best_fn_hz": 2.288839,
+    "best_ms": 8.090039,
+    "within_10pct_of_best_hz": [
+     [
+      2.0,
+      5.141931
+     ]
+    ],
+    "worse_than_rigid_hz": [],
+    "rigid_best_rpm_ms": 0.319031,
+    "best_rpm_isolator_ms": {
+     "5 Hz": 7.679504,
+     "10 Hz": 2.910986,
+     "20 Hz": 1.681812
+    },
+    "feasible_set_reentries": 0,
+    "budget_T10_rad": {
+     "rigid": {
+      "gust: scale factor": 0.562115,
+      "gust: misalignment": 0.194965,
+      "gust: dynamic mismatch": 0.267347,
+      "broadband vibration": 0.572824,
+      "classical-sensor noise": 0.182377,
+      "propeller tones": 4.978414,
+      "total": 5.056823
+     },
+     "10 Hz": {
+      "gust: scale factor": 0.576809,
+      "gust: misalignment": 0.203694,
+      "gust: dynamic mismatch": 0.404149,
+      "broadband vibration": 0.088702,
+      "classical-sensor noise": 0.182377,
+      "propeller tones": 0.121793,
+      "total": 0.770389
+     }
+    }
+   },
+   "quarter": {
+    "rigid_ms": 0.637256,
+    "isolator_ms": {
+     "3 Hz": 8.099756,
+     "4 Hz": 7.956433,
+     "5 Hz": 7.698938,
+     "7 Hz": 7.834973,
+     "10 Hz": 7.832544,
+     "15 Hz": 7.847119,
+     "20 Hz": 5.911047,
+     "30 Hz": 2.86969,
+     "50 Hz": 1.635657,
+     "100 Hz": 0.617822
+    },
+    "best_fn_hz": 2.619391,
+    "best_ms": 8.114331,
+    "within_10pct_of_best_hz": [
+     [
+      2.0,
+      17.313814
+     ]
+    ],
+    "worse_than_rigid_hz": [
+     [
+      100.0,
+      100.0
+     ]
+    ],
+    "rigid_best_rpm_ms": 0.663977,
+    "best_rpm_isolator_ms": {
+     "5 Hz": 7.706226,
+     "10 Hz": 7.866553,
+     "20 Hz": 7.261682
+    },
+    "feasible_set_reentries": 0,
+    "budget_T10_rad": {
+     "rigid": {
+      "gust: scale factor": 0.562115,
+      "gust: misalignment": 0.194965,
+      "gust: dynamic mismatch": 0.267347,
+      "broadband vibration": 0.572824,
+      "classical-sensor noise": 0.182377,
+      "propeller tones": 1.244604,
+      "total": 1.528361
+     },
+     "10 Hz": {
+      "gust: scale factor": 0.576809,
+      "gust: misalignment": 0.203694,
+      "gust: dynamic mismatch": 0.404149,
+      "broadband vibration": 0.088702,
+      "classical-sensor noise": 0.182377,
+      "propeller tones": 0.030448,
+      "total": 0.76131
+     }
+    }
+   },
+   "none": {
+    "rigid_ms": 5.410632,
+    "isolator_ms": {
+     "3 Hz": 8.102185,
+     "4 Hz": 7.961292,
+     "5 Hz": 7.708655,
+     "7 Hz": 7.851978,
+     "10 Hz": 7.868982,
+     "15 Hz": 7.937,
+     "20 Hz": 7.35885,
+     "30 Hz": 6.039795,
+     "50 Hz": 4.511829,
+     "100 Hz": 2.949854
+    },
+    "best_fn_hz": 2.619391,
+    "best_ms": 8.114331,
+    "within_10pct_of_best_hz": [
+     [
+      2.0,
+      19.814263
+     ]
+    ],
+    "worse_than_rigid_hz": [
+     [
+      38.895897,
+      100.0
+     ]
+    ],
+    "budget_T10_rad": {
+     "rigid": {
+      "gust: scale factor": 0.562115,
+      "gust: misalignment": 0.194965,
+      "gust: dynamic mismatch": 0.267347,
+      "broadband vibration": 0.572824,
+      "classical-sensor noise": 0.182377,
+      "total": 0.887045
+     },
+     "10 Hz": {
+      "gust: scale factor": 0.576809,
+      "gust: misalignment": 0.203694,
+      "gust: dynamic mismatch": 0.404149,
+      "broadband vibration": 0.088702,
+      "classical-sensor noise": 0.182377,
+      "total": 0.760701
+     }
+    }
+   }
+  },
+  "by_broadband_level": {
+   "0.05 g": {
+    "MIL-STD-810H": {
+     "rigid_ms": 0.304456,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.092468,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       5.141931
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "quarter": {
+     "rigid_ms": 0.642114,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.114331,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       19.814263
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       100.0,
+       100.0
+      ]
+     ]
+    },
+    "none": {
+     "rigid_ms": 7.652783,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.11676,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       29.698427
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       25.950652,
+       100.0
+      ]
+     ]
+    }
+   },
+   "0.1 g": {
+    "MIL-STD-810H": {
+     "rigid_ms": 0.304456,
+     "best_fn_hz": 2.288839,
+     "best_ms": 8.090039,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       5.141931
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "quarter": {
+     "rigid_ms": 0.637256,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.114331,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       17.313814
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       100.0,
+       100.0
+      ]
+     ]
+    },
+    "none": {
+     "rigid_ms": 5.410632,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.114331,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       19.814263
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       38.895897,
+       100.0
+      ]
+     ]
+    }
+   },
+   "0.2 g": {
+    "MIL-STD-810H": {
+     "rigid_ms": 0.304456,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.08761,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       5.141931
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "quarter": {
+     "rigid_ms": 0.62511,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.109473,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       13.219725
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       100.0,
+       100.0
+      ]
+     ]
+    },
+    "none": {
+     "rigid_ms": 1.941736,
+     "best_fn_hz": 2.619391,
+     "best_ms": 8.109473,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       15.128908
+      ]
+     ],
+     "worse_than_rigid_hz": [
+      [
+       100.0,
+       100.0
+      ]
+     ]
+    }
+   },
+   "0.5 g": {
+    "MIL-STD-810H": {
+     "rigid_ms": 0.299597,
+     "best_fn_hz": 2.288839,
+     "best_ms": 8.060889,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       4.493048
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "quarter": {
+     "rigid_ms": 0.554663,
+     "best_fn_hz": 2.288839,
+     "best_ms": 8.077893,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       7.706935
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "none": {
+     "rigid_ms": 0.780579,
+     "best_fn_hz": 2.288839,
+     "best_ms": 8.080322,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       8.819966
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    }
+   },
+   "1 g": {
+    "MIL-STD-810H": {
+     "rigid_ms": 0.282593,
+     "best_fn_hz": 2.0,
+     "best_ms": 7.983154,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       3.92605
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "quarter": {
+     "rigid_ms": 0.423486,
+     "best_fn_hz": 2.0,
+     "best_ms": 8.000159,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       4.493048
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    },
+    "none": {
+     "rigid_ms": 0.462354,
+     "best_fn_hz": 2.0,
+     "best_ms": 8.000159,
+     "within_10pct_of_best_hz": [
+      [
+       2.0,
+       4.493048
+      ]
+     ],
+     "worse_than_rigid_hz": []
+    }
+   }
+  },
+  "one_p_tolerance_g_peak": {
+   "MIL-STD-810H": {
+    "rigid": 10.944896,
+    "3 Hz": 0.356876,
+    "5 Hz": 0.165233,
+    "10 Hz": 0.467352,
+    "20 Hz": 0.275006,
+    "25 Hz": 0.203159,
+    "27 Hz": 0.21311,
+    "30 Hz": 0.245121,
+    "50 Hz": 1.250479,
+    "worst_fn_hz": 5.917972,
+    "worst_value": 0.078295
+   },
+   "quarter": {
+    "rigid": 2.378822,
+    "3 Hz": 0.37876,
+    "5 Hz": 0.225314,
+    "10 Hz": 0.074356,
+    "20 Hz": 0.006692,
+    "25 Hz": 0.027193,
+    "27 Hz": 0.032095,
+    "30 Hz": 0.04433,
+    "50 Hz": 0.281645,
+    "worst_fn_hz": 19.972118,
+    "worst_value": 0.006075
+   },
+   "none": {
+    "rigid": 0.023745,
+    "3 Hz": 0.379965,
+    "5 Hz": 0.228262,
+    "10 Hz": 0.078364,
+    "20 Hz": 0.01621,
+    "25 Hz": 0.010046,
+    "27 Hz": 0.00991,
+    "30 Hz": 0.010326,
+    "50 Hz": 0.032776,
+    "worst_fn_hz": 25.980086,
+    "worst_value": 0.009898
+   }
+  },
+  "one_p_transmissibility": {
+   "5 Hz": [
+    0.089066,
+    0.079422
+   ],
+   "10 Hz": [
+    0.249348,
+    0.212323
+   ],
+   "20 Hz": [
+    1.332352,
+    0.994767
+   ],
+   "25.83 Hz": [
+    2.692282,
+    2.25837
+   ],
+   "28.33 Hz": [
+    2.649295,
+    2.692309
+   ],
+   "30 Hz": [
+    2.455969,
+    2.720609
+   ]
+  },
+  "one_p_transmissibility_peak": 2.733921,
+  "c130_4blade_vertical_1p_g_peak": 0.5,
+  "one_p_tolerance_below_rigid_hz": {
+   "MIL-STD-810H": [
+    [
+     2.0,
+     100.0
+    ]
+   ],
+   "quarter": [
+    [
+     2.0,
+     93.636653
+    ]
+   ],
+   "none": [
+    [
+     17.511199,
+     42.5399
+    ]
+   ]
+  },
+  "c130_1p_over_worst_tolerance_no_bpf": 50.514508,
+  "bpf_response_T_ms": {
+   "first_peak": [
+    4.411765,
+    4.83871
+   ],
+   "first_null": [
+    8.823529,
+    9.677419
+   ]
+  },
+  "ambiguity_with_tones_at_limit_over_pmax": {
+   "1 tone(s)": {
+    "0.25 of variance": 0.71566,
+    "0.5 of variance": 0.215214,
+    "0.75 of variance": 0.00439,
+    "0.95 of variance": 0.0
+   },
+   "4 tone(s)": {
+    "0.25 of variance": 0.911529,
+    "0.5 of variance": 0.664978,
+    "0.75 of variance": 0.280553,
+    "0.95 of variance": 0.004897
+   }
+  },
+  "amplitude_factor_vs_zone": {
+   "forward of propeller": 0.564076,
+   "within one blade radius of propeller plane": 1.954017,
+   "aft of propeller": 1.0
+  },
+  "tone_term_rad": {
+   "5 Hz": {
+    "tone_free_tmax_ms": 7.708655,
+    "MIL-STD-810H": {
+     "at_tone_free_tmax": 0.137966,
+     "max_up_to_10ms": 0.353058,
+     "T_of_max_ms": 4.85
+    },
+    "quarter": {
+     "at_tone_free_tmax": 0.034492,
+     "max_up_to_10ms": 0.088265,
+     "T_of_max_ms": 4.85
+    }
+   },
+   "10 Hz": {
+    "tone_free_tmax_ms": 7.868982,
+    "MIL-STD-810H": {
+     "at_tone_free_tmax": 0.247709,
+     "max_up_to_10ms": 0.725881,
+     "T_of_max_ms": 4.85
+    },
+    "quarter": {
+     "at_tone_free_tmax": 0.061927,
+     "max_up_to_10ms": 0.18147,
+     "T_of_max_ms": 4.85
+    }
+   }
+  },
+  "sway_mm": {
+   "3 Hz": {
+    "gust_sigma4": 7.036712,
+    "tones_full_level": 0.025266
+   },
+   "4 Hz": {
+    "gust_sigma4": 3.927136,
+    "tones_full_level": 0.02528
+   },
+   "5 Hz": {
+    "gust_sigma4": 2.532834,
+    "tones_full_level": 0.0253
+   }
+  }
+ },
+ "flight_comparison": {
+  "G19": {
+   "bands_hz": {
+    "full": [
+     0.005,
+     100.0
+    ],
+    "0.2-20 Hz": [
+     0.2,
+     20.0
+    ],
+    "below 1 Hz": [
+     0.005,
+     1.0
+    ],
+    "below 5 Hz": [
+     0.005,
+     5.0
+    ]
+   },
+   "vertical_rms_m_s2": {
+    "sigma=1": {
+     "full": {
+      "WB": 0.582074,
+      "fuselage_min": 0.579626,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 0.64668,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 0.607048,
+       "W2": 0.935071,
+       "W3": 1.867116
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 0.492521,
+      "fuselage_min": 0.489778,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 0.564852,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 0.519045,
+       "W2": 0.871087,
+       "W3": 1.827889
+      }
+     },
+     "below 1 Hz": {
+      "WB": 0.541106,
+      "fuselage_min": 0.51463,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 0.581287,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 0.544391,
+       "W2": 0.549165,
+       "W3": 0.561217
+      }
+     },
+     "below 5 Hz": {
+      "WB": 0.576154,
+      "fuselage_min": 0.56475,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 0.6259,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 0.58067,
+       "W2": 0.633585,
+       "W3": 0.86571
+      }
+     }
+    },
+    "sigma=2": {
+     "full": {
+      "WB": 1.164148,
+      "fuselage_min": 1.159251,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 1.29336,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 1.214095,
+       "W2": 1.870142,
+       "W3": 3.734232
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 0.985041,
+      "fuselage_min": 0.979557,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 1.129705,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 1.038089,
+       "W2": 1.742174,
+       "W3": 3.655778
+      }
+     },
+     "below 1 Hz": {
+      "WB": 1.082212,
+      "fuselage_min": 1.02926,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 1.162574,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 1.088782,
+       "W2": 1.09833,
+       "W3": 1.122433
+      }
+     },
+     "below 5 Hz": {
+      "WB": 1.152307,
+      "fuselage_min": 1.1295,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 1.251801,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 1.16134,
+       "W2": 1.267171,
+       "W3": 1.731419
+      }
+     }
+    },
+    "sigma=4": {
+     "full": {
+      "WB": 2.328296,
+      "fuselage_min": 2.318502,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 2.586721,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 2.428191,
+       "W2": 3.740284,
+       "W3": 7.468464
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 1.970082,
+      "fuselage_min": 1.959114,
+      "fuselage_min_station": "F3",
+      "fuselage_max": 2.259409,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 2.076178,
+       "W2": 3.484349,
+       "W3": 7.311556
+      }
+     },
+     "below 1 Hz": {
+      "WB": 2.164424,
+      "fuselage_min": 2.05852,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 2.325149,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 2.177563,
+       "W2": 2.196659,
+       "W3": 2.244866
+      }
+     },
+     "below 5 Hz": {
+      "WB": 2.304615,
+      "fuselage_min": 2.258999,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 2.503602,
+      "fuselage_max_station": "F7",
+      "wing": {
+       "W1": 2.32268,
+       "W2": 2.534342,
+       "W3": 3.462838
+      }
+     }
+    }
+   },
+   "modes": [
+    {
+     "f_hz": 5.513574,
+     "name": "symmetric wing bending",
+     "wb_over_w3": 0.048179,
+     "fuselage_max_over_w3": 0.147888
+    },
+    {
+     "f_hz": 6.965227,
+     "name": "tailplane roll",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 8.633908,
+     "name": "fin torsion",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 9.025951,
+     "name": "fuselage vertical bending",
+     "wb_over_w3": 0.312999,
+     "fuselage_max_over_w3": 0.762649
+    },
+    {
+     "f_hz": 9.595645,
+     "name": "fin torsion",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 10.709594,
+     "name": "antisymmetric wing bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 13.173157,
+     "name": "wing in-plane bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 17.813132,
+     "name": "symmetric wing bending",
+     "wb_over_w3": 0.090209,
+     "fuselage_max_over_w3": 0.245538
+    },
+    {
+     "f_hz": 21.126541,
+     "name": "wing torsion",
+     "wb_over_w3": 0.308803,
+     "fuselage_max_over_w3": 0.560175
+    },
+    {
+     "f_hz": 21.549964,
+     "name": "tailplane roll",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    }
+   ],
+   "w3_over_wb_sigma2": {
+    "full": 3.207695,
+    "0.2-20 Hz": 3.711295,
+    "below 1 Hz": 1.037166,
+    "below 5 Hz": 1.502567
+   }
+  },
+  "M12": {
+   "bands_hz": {
+    "full": [
+     0.005,
+     100.0
+    ],
+    "0.2-20 Hz": [
+     0.2,
+     20.0
+    ],
+    "below 1 Hz": [
+     0.005,
+     1.0
+    ],
+    "below 5 Hz": [
+     0.005,
+     5.0
+    ]
+   },
+   "vertical_rms_m_s2": {
+    "sigma=1": {
+     "full": {
+      "WB": 0.6196,
+      "fuselage_min": 0.612085,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 0.645311,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 0.627346,
+       "W2": 0.805109,
+       "W3": 1.474685
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 0.435846,
+      "fuselage_min": 0.425509,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 0.469473,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 0.444519,
+       "W2": 0.668452,
+       "W3": 1.405005
+      }
+     },
+     "below 1 Hz": {
+      "WB": 0.583548,
+      "fuselage_min": 0.569277,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 0.605156,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 0.582464,
+       "W2": 0.579549,
+       "W3": 0.588804
+      }
+     },
+     "below 5 Hz": {
+      "WB": 0.615688,
+      "fuselage_min": 0.604104,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 0.642243,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 0.608101,
+       "W2": 0.738656,
+       "W3": 1.352296
+      }
+     }
+    },
+    "sigma=2": {
+     "full": {
+      "WB": 1.2392,
+      "fuselage_min": 1.224171,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 1.290622,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 1.254693,
+       "W2": 1.610218,
+       "W3": 2.94937
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 0.871691,
+      "fuselage_min": 0.851019,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 0.938946,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 0.889038,
+       "W2": 1.336905,
+       "W3": 2.810009
+      }
+     },
+     "below 1 Hz": {
+      "WB": 1.167097,
+      "fuselage_min": 1.138553,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 1.210313,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 1.164929,
+       "W2": 1.159098,
+       "W3": 1.177608
+      }
+     },
+     "below 5 Hz": {
+      "WB": 1.231375,
+      "fuselage_min": 1.208208,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 1.284487,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 1.216203,
+       "W2": 1.477312,
+       "W3": 2.704591
+      }
+     }
+    },
+    "sigma=4": {
+     "full": {
+      "WB": 2.478401,
+      "fuselage_min": 2.448342,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 2.581243,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 2.509385,
+       "W2": 3.220435,
+       "W3": 5.898741
+      }
+     },
+     "0.2-20 Hz": {
+      "WB": 1.743383,
+      "fuselage_min": 1.702037,
+      "fuselage_min_station": "F2",
+      "fuselage_max": 1.877893,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 1.778075,
+       "W2": 2.673809,
+       "W3": 5.620019
+      }
+     },
+     "below 1 Hz": {
+      "WB": 2.334194,
+      "fuselage_min": 2.277107,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 2.420625,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 2.329857,
+       "W2": 2.318196,
+       "W3": 2.355216
+      }
+     },
+     "below 5 Hz": {
+      "WB": 2.462751,
+      "fuselage_min": 2.416415,
+      "fuselage_min_station": "F1",
+      "fuselage_max": 2.568973,
+      "fuselage_max_station": "F5",
+      "wing": {
+       "W1": 2.432406,
+       "W2": 2.954625,
+       "W3": 5.409182
+      }
+     }
+    }
+   },
+   "modes": [
+    {
+     "f_hz": 2.4973,
+     "name": "symmetric wing bending",
+     "wb_over_w3": 0.080334,
+     "fuselage_max_over_w3": 0.108836
+    },
+    {
+     "f_hz": 5.222193,
+     "name": "fin bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 5.735302,
+     "name": "antisymmetric wing bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 7.053365,
+     "name": "fuselage vertical bending",
+     "wb_over_w3": 0.446367,
+     "fuselage_max_over_w3": 1.796585
+    },
+    {
+     "f_hz": 9.665871,
+     "name": "wing in-plane bending",
+     "wb_over_w3": 0.007475,
+     "fuselage_max_over_w3": 0.287183
+    },
+    {
+     "f_hz": 10.226032,
+     "name": "symmetric wing bending",
+     "wb_over_w3": 0.108899,
+     "fuselage_max_over_w3": 0.172559
+    },
+    {
+     "f_hz": 11.325457,
+     "name": "fuselage lateral bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 11.81395,
+     "name": "tailplane roll",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 18.209483,
+     "name": "antisymmetric wing bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    },
+    {
+     "f_hz": 19.208049,
+     "name": "fuselage lateral bending",
+     "wb_over_w3": 0.0,
+     "fuselage_max_over_w3": 0.0
+    }
+   ],
+   "w3_over_wb_sigma2": {
+    "full": 2.380059,
+    "0.2-20 Hz": 3.223628,
+    "below 1 Hz": 1.009006,
+    "below 5 Hz": 2.196398
+   }
+  },
+  "against_sources": {
+   "data": {
+    "studinger_rms_range": [
+     0.06,
+     0.7
+    ],
+    "bidel_quiet_excursion": 0.3,
+    "bidel_turbulent_excursion": 10.0
+   },
+   "studinger_equivalent_sigma_w_wing_box": [
+    0.110884,
+    1.293647
+   ],
+   "studinger_equivalent_sigma_w_fuselage": [
+    0.103219,
+    1.3602
+   ],
+   "bidel_quiet_over_rms_sigma1": {
+    "WB": 0.520694
+   },
+   "bidel_turbulent_over_rms_sigma4": {
+    "WB": 4.33912,
+    "fuselage": [
+     3.994246,
+     4.426739
+    ]
+   }
+  }
+ },
+ "nav_classical_1h_m": {
+  "final": 199.859288,
+  "peak": 319.155462
+ },
+ "nav_1h_m": {
+  "G19 F1 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 25.802932,
+    "avail": 0.999886,
+    "final_m": 5.496814
+   },
+   "scheduled": {
+    "T_ms": 10.895764,
+    "sa_ug": 25.478663,
+    "avail": 0.999001,
+    "final_m": 5.439456
+   }
+  },
+  "G19 F1 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 46.515956,
+    "avail": 0.967551,
+    "final_m": 8.917136
+   },
+   "scheduled": {
+    "T_ms": 8.012305,
+    "sa_ug": 47.107418,
+    "avail": 0.999003,
+    "final_m": 8.895184
+   }
+  },
+  "G19 F1 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 90.307838,
+    "avail": 0.729267,
+    "final_m": 15.126823
+   },
+   "scheduled": {
+    "T_ms": 5.75072,
+    "sa_ug": 91.441725,
+    "avail": 0.999004,
+    "final_m": 13.843413
+   }
+  },
+  "G19 WB sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 23.277232,
+    "avail": 0.999981,
+    "final_m": 5.026989
+   },
+   "scheduled": {
+    "T_ms": 11.537073,
+    "sa_ug": 22.720992,
+    "avail": 0.999003,
+    "final_m": 4.923607
+   }
+  },
+  "G19 WB sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 40.839772,
+    "avail": 0.985165,
+    "final_m": 8.034627
+   },
+   "scheduled": {
+    "T_ms": 8.563733,
+    "sa_ug": 41.241742,
+    "avail": 0.999002,
+    "final_m": 8.051963
+   }
+  },
+  "G19 WB sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 78.562822,
+    "avail": 0.794512,
+    "final_m": 13.528384
+   },
+   "scheduled": {
+    "T_ms": 6.170972,
+    "sa_ug": 79.392429,
+    "avail": 0.999007,
+    "final_m": 12.677346
+   }
+  },
+  "G19 F7 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 26.919101,
+    "avail": 0.999783,
+    "final_m": 5.699693
+   },
+   "scheduled": {
+    "T_ms": 10.645557,
+    "sa_ug": 26.691676,
+    "avail": 0.999001,
+    "final_m": 5.660537
+   }
+  },
+  "G19 F7 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 48.980821,
+    "avail": 0.957758,
+    "final_m": 9.292438
+   },
+   "scheduled": {
+    "T_ms": 7.808252,
+    "sa_ug": 49.60801,
+    "avail": 0.999002,
+    "final_m": 9.236583
+   }
+  },
+  "G19 F7 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 95.378468,
+    "avail": 0.702965,
+    "final_m": 15.815919
+   },
+   "scheduled": {
+    "T_ms": 5.597681,
+    "sa_ug": 96.493246,
+    "avail": 0.999006,
+    "final_m": 14.308046
+   }
+  },
+  "G19 W3 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 87.012792,
+    "avail": 0.746999,
+    "final_m": 14.679618
+   },
+   "scheduled": {
+    "T_ms": 5.840601,
+    "sa_ug": 88.634981,
+    "avail": 0.999006,
+    "final_m": 13.579639
+   }
+  },
+  "G19 W3 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 172.584683,
+    "avail": 0.435569,
+    "final_m": 27.79426
+   },
+   "scheduled": {
+    "T_ms": 4.149878,
+    "sa_ug": 175.560042,
+    "avail": 0.999006,
+    "final_m": 20.843585
+   }
+  },
+  "G19 W3 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 344.445147,
+    "avail": 0.227217,
+    "final_m": 65.637153
+   },
+   "scheduled": {
+    "T_ms": 2.937708,
+    "sa_ug": 350.042627,
+    "avail": 0.999016,
+    "final_m": 35.162587
+   }
+  },
+  "M12 F1 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 31.796512,
+    "avail": 0.998254,
+    "final_m": 6.554766
+   },
+   "scheduled": {
+    "T_ms": 9.739465,
+    "sa_ug": 31.878358,
+    "avail": 0.999005,
+    "final_m": 6.566561
+   }
+  },
+  "M12 F1 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 59.536894,
+    "avail": 0.905243,
+    "final_m": 10.855412
+   },
+   "scheduled": {
+    "T_ms": 7.084351,
+    "sa_ug": 60.241072,
+    "avail": 0.999006,
+    "final_m": 10.583459
+   }
+  },
+  "M12 F1 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 116.957838,
+    "avail": 0.604888,
+    "final_m": 18.820884
+   },
+   "scheduled": {
+    "T_ms": 5.063257,
+    "sa_ug": 117.931057,
+    "avail": 0.999007,
+    "final_m": 16.173359
+   }
+  },
+  "M12 WB sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 31.079836,
+    "avail": 0.998638,
+    "final_m": 6.432107
+   },
+   "scheduled": {
+    "T_ms": 9.858496,
+    "sa_ug": 31.124136,
+    "avail": 0.999,
+    "final_m": 6.438697
+   }
+  },
+  "M12 WB sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 58.003394,
+    "avail": 0.913658,
+    "final_m": 10.632461
+   },
+   "scheduled": {
+    "T_ms": 7.179089,
+    "sa_ug": 58.669106,
+    "avail": 0.999005,
+    "final_m": 10.394101
+   }
+  },
+  "M12 WB sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 113.833844,
+    "avail": 0.617731,
+    "final_m": 18.374503
+   },
+   "scheduled": {
+    "T_ms": 5.133704,
+    "sa_ug": 114.729262,
+    "avail": 0.999005,
+    "final_m": 15.903135
+   }
+  },
+  "M12 F5 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 31.559724,
+    "avail": 0.998388,
+    "final_m": 6.514345
+   },
+   "scheduled": {
+    "T_ms": 9.778333,
+    "sa_ug": 31.628359,
+    "avail": 0.999003,
+    "final_m": 6.524321
+   }
+  },
+  "M12 F5 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 59.030786,
+    "avail": 0.908041,
+    "final_m": 10.781976
+   },
+   "scheduled": {
+    "T_ms": 7.118359,
+    "sa_ug": 59.699176,
+    "avail": 0.999,
+    "final_m": 10.518556
+   }
+  },
+  "M12 F5 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 115.927149,
+    "avail": 0.609077,
+    "final_m": 18.673073
+   },
+   "scheduled": {
+    "T_ms": 5.087549,
+    "sa_ug": 116.806287,
+    "avail": 0.999007,
+    "final_m": 16.078687
+   }
+  },
+  "M12 W3 sigma=1": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 63.984671,
+    "avail": 0.879966,
+    "final_m": 11.494865
+   },
+   "scheduled": {
+    "T_ms": 6.817139,
+    "sa_ug": 65.076739,
+    "avail": 0.999003,
+    "final_m": 11.147294
+   }
+  },
+  "M12 W3 sigma=2": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 126.002862,
+    "avail": 0.570082,
+    "final_m": 20.142789
+   },
+   "scheduled": {
+    "T_ms": 4.859204,
+    "sa_ug": 128.00535,
+    "avail": 0.99901,
+    "final_m": 17.010726
+   }
+  },
+  "M12 W3 sigma=4": {
+   "fixed10": {
+    "T_ms": 10.0,
+    "sa_ug": 251.012855,
+    "avail": 0.308051,
+    "final_m": 43.706878
+   },
+   "scheduled": {
+    "T_ms": 3.44541,
+    "sa_ug": 254.588977,
+    "avail": 0.999011,
+    "final_m": 27.237286
+   }
+  }
+ },
+ "monte_carlo": {
+  "runs": 200,
+  "mc_std_m": 8.077296,
+  "covariance_m": 8.034627
+ },
+ "stiffness_sensitivity": {
+  "G19 x0.7": {
+   "modes_hz": [
+    4.612988,
+    5.82753,
+    7.223649,
+    7.551656,
+    8.028299,
+    8.960291
+   ],
+   "tmax_ms": {
+    "F1": 6.945886,
+    "F2": 7.958862,
+    "F3": 8.194495,
+    "WB": 8.128906,
+    "F5": 8.005017,
+    "F6": 7.749951,
+    "F7": 6.967749,
+    "W1": 6.744263,
+    "W2": 4.341785,
+    "W3": 2.770093
+   }
+  },
+  "G19 x1.0": {
+   "modes_hz": [
+    5.513574,
+    6.965227,
+    8.633908,
+    9.025951,
+    9.595645,
+    10.709594
+   ],
+   "tmax_ms": {
+    "F1": 6.229272,
+    "F2": 7.609058,
+    "F3": 7.980725,
+    "WB": 7.868982,
+    "F5": 7.81554,
+    "F6": 7.604199,
+    "F7": 6.613086,
+    "W1": 6.496484,
+    "W2": 4.079431,
+    "W3": 2.631628
+   }
+  },
+  "G19 x1.3": {
+   "modes_hz": [
+    6.286443,
+    7.941576,
+    9.844167,
+    10.291161,
+    10.940711,
+    12.210814
+   ],
+   "tmax_ms": {
+    "F1": 5.847888,
+    "F2": 7.278687,
+    "F3": 7.820398,
+    "WB": 7.72323,
+    "F5": 7.672217,
+    "F6": 7.475452,
+    "F7": 6.474622,
+    "W1": 6.411462,
+    "W2": 3.834082,
+    "W3": 2.485876
+   }
+  },
+  "M12 x0.7": {
+   "modes_hz": [
+    2.089391,
+    4.3692,
+    4.798497,
+    5.901268,
+    8.08705,
+    8.555712
+   ],
+   "tmax_ms": {
+    "F1": 6.530493,
+    "F2": 7.079492,
+    "WB": 6.877869,
+    "F4": 6.455188,
+    "F5": 6.962891,
+    "W1": 5.731287,
+    "W2": 4.20575,
+    "W3": 3.462415
+   }
+  },
+  "M12 x1.0": {
+   "modes_hz": [
+    2.4973,
+    5.222193,
+    5.735302,
+    7.053365,
+    9.665871,
+    10.226032
+   ],
+   "tmax_ms": {
+    "F1": 6.294861,
+    "F2": 6.96532,
+    "WB": 6.719971,
+    "F4": 6.192834,
+    "F5": 6.81228,
+    "W1": 5.655981,
+    "W2": 4.169312,
+    "W3": 3.161194
+   }
+  },
+  "M12 x1.3": {
+   "modes_hz": [
+    2.84736,
+    5.954216,
+    6.53925,
+    8.042073,
+    11.020788,
+    11.65947
+   ],
+   "tmax_ms": {
+    "F1": 6.173401,
+    "F2": 6.948315,
+    "WB": 6.78313,
+    "F4": 6.294861,
+    "F5": 6.785559,
+    "W1": 6.010645,
+    "W2": 4.582275,
+    "W3": 3.265649
+   }
+  }
+ },
+ "isolator_sway_mm": {
+  "5 Hz": {
+   "gust_sigma4": 2.532834,
+   "broadband_0p1g": 0.003733
+  },
+  "10 Hz": {
+   "gust_sigma4": 0.603789,
+   "broadband_0p1g": 0.004196
+  },
+  "20 Hz": {
+   "gust_sigma4": 0.148183,
+   "broadband_0p1g": 0.007328
+  }
+ },
+ "runtime_s": 44.275494
+}
