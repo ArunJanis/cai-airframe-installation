@@ -1,4 +1,4 @@
-"""Figures 1-9. Each function takes the dictionary returned by pipeline.compute and returns a figure."""
+"""Figures 1-10. Each function takes the dictionary returned by pipeline.compute and returns a figure."""
 import numpy as np
 import matplotlib
 import matplotlib.pyplot as plt
@@ -9,7 +9,7 @@ from . import airframe as af
 from . import cai
 
 K_, G1, G2, G3 = '#000000', '#4D4D4D', '#8C8C8C', '#C8C8C8'
-W2C = 7.16          # IEEE double-column width, inches
+W2C = 7.16          # figure width, inches
 SIGW = (1.0, 2.0, 4.0)
 
 
@@ -96,7 +96,7 @@ def fig2_modes(R, name='G19'):
 
 def fig3_station_psd(R):
     F = R['fgrid']
-    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.35), sharey=True)
+    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.75), sharey=True)
     sel = {'G19': [('WB', '-', K_), ('F1', '--', K_), ('F7', ':', K_), ('W3', '-', G2)],
            'M12': [('WB', '-', K_), ('F1', '--', K_), ('F5', ':', K_), ('W3', '-', G2)]}
     labs = {'WB': 'wing box (WB)', 'F1': 'nose (F1)', 'F7': 'aft fuselage (F7, F5)', 'F5': 'aft fuselage (F7, F5)',
@@ -156,7 +156,63 @@ TERM_STYLE = [('gust: scale factor', '--', K_, 1.0, 'gust, scale factor'),
               ('classical-sensor noise', ':', G2, 1.2, 'classical-sensor noise')]
 
 
-def fig4_residual_budget(R):
+def fig4_time_domain(R):
+    """Simulated records beside the spectral model: motion, shot residuals, residual RMS and ambiguity."""
+    H, rows = R['histories'], R['summary']['time_domain']
+    fig, axs = plt.subplots(2, 2, figsize=(W2C, 4.3))
+    axs = axs.ravel()
+    ax = axs[0]
+    for k, c, lw, lab in (('F1', G2, 0.7, 'nose (F1)'), ('WB', K_, 0.8, 'wing box (WB)')):
+        ax.plot(H[k]['t'], H[k]['fz'], color=c, lw=lw, label=lab)
+    ax.set_xlim(0, 15)
+    ax.set_ylim(-5, 5)
+    ax.set_yticks([-4, -2, 0, 2, 4])
+    ax.set_xlabel('Time (s)')
+    ax.set_ylabel('Vertical specific force (m/s$^2$)')
+    ax.legend(loc='upper right', fontsize=7, ncol=2, columnspacing=1.0, handlelength=1.6)
+    ax = axs[1]
+    ax.axhspan(-np.pi / 2, np.pi / 2, color=G3, alpha=0.35, lw=0)
+    for k, mk, c, mfc, lab in (('F1', 's', G2, 'white', 'nose (F1)'), ('WB', 'o', K_, K_, 'wing box (WB)')):
+        ax.plot(H[k]['ts'], H[k]['r'], mk, ms=2.8, mec=c, mfc=mfc, mew=0.7, ls='none', label=lab)
+    ax.set_xlim(-1, 61)
+    ax.set_ylim(-3.6, 3.6)
+    ax.set_yticks([-3, -2, -1, 0, 1, 2, 3])
+    ax.set_xlabel('Time (s)')
+    ax.set_ylabel('Residual phase of a shot (rad)')
+    ax.legend(loc='upper right', fontsize=7, ncol=2, columnspacing=1.0, handletextpad=0.3)
+    sty = [(('G19', 'F1', '10 Hz'), 's', K_, 'white', 'G19 nose'), (('G19', 'WB', '10 Hz'), 'o', K_, K_, 'G19 wing box'),
+           (('G19', 'WB', 'rigid'), 'D', G2, 'white', 'G19 wing box, rigid mount'),
+           (('G19', 'W3', '10 Hz'), '^', K_, 'white', 'G19 outer wing'), (('M12', 'WB', '10 Hz'), 'v', G2, G2, 'M12 wing box'),
+           (('M12', 'W3', '10 Hz'), 'x', G2, G2, 'M12 outer wing')]
+    for key, mk, c, mfc, lab in sty:
+        q = sorted([x for x in rows if (x['airframe'], x['station'], x['mount']) == key], key=lambda x: x['T_ms'])
+        T = [x['T_ms'] for x in q]
+        axs[2].semilogy(T, [x['spectral_rms'] for x in q], '-', color=G3, lw=1.0, zorder=1)
+        axs[2].semilogy(T, [x['rms'] for x in q], mk, ms=3.8, mec=c, mfc=mfc, ls='none', label=lab)
+        z = [x for x in q if x['p_amb'] * x['shots'] >= 20]
+        axs[3].errorbar([x['spectral_p_amb'] for x in z], [x['p_amb'] for x in z],
+                        yerr=[[x['p_amb'] - x['p_amb_ci'][0] for x in z], [x['p_amb_ci'][1] - x['p_amb'] for x in z]],
+                        fmt=mk, ms=3.8, mec=c, mfc=mfc, ecolor=c, elinewidth=0.6, ls='none')
+    axs[2].set_xlabel('Interrogation time $T$ (ms)')
+    axs[2].set_ylabel('Residual phase, 1$\\sigma$ (rad)')
+    axs[2].set_ylim(0.06, 2.6)
+    axs[2].set_xlim(1, 12.5)
+    ln = np.array([3e-4, 0.5])
+    axs[3].loglog(ln, ln, '-', color=G3, lw=1.0, zorder=0)
+    axs[3].set_xlim(*ln)
+    axs[3].set_ylim(*ln)
+    axs[3].set_xlabel('Ambiguity probability, spectral model')
+    axs[3].set_ylabel('Simulated ambiguous fraction')
+    hdl = [Line2D([], [], marker=mk, mec=c, mfc=mfc, ls='none', ms=3.8) for _, mk, c, mfc, _ in sty]
+    fig.legend(hdl, [x[4] for x in sty], loc='lower center', ncol=6, fontsize=7, bbox_to_anchor=(0.52, -0.005),
+               columnspacing=1.2, handletextpad=0.3)
+    for a, t in zip(axs, ('(a)', '(b)', '(c)', '(d)')):
+        plabel(a, t, -0.16)
+    fig.tight_layout(w_pad=1.0, h_pad=1.0, rect=(0, 0.045, 1, 1))
+    return fig
+
+
+def fig6_residual_budget(R):
     TT, TERMS = R['TT'], R['terms']
     fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.4), sharey=True)
     for ax, lab in zip(axs, ('bare', 'iso')):
@@ -224,9 +280,54 @@ TONE_STYLE = [('none', '-', 'o', 'no propeller tones'), ('quarter', '--', 's', '
               ('MIL-STD-810H', ':', '^', 'tones of MIL-STD-810H')]
 
 
-def fig6_design_maps(R):
+def fig8_station_index(R):
+    """Frequency weighting of the classical channel, and usable interrogation time against the station index."""
+    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.6))
+    ax = axs[0]
+    f, c, fx = np.logspace(-1, 2, 400), cai.CLS, cai.corner_frequency()
+    dyn = np.abs(c['eps_sf'] + c['eta'] * (1 - cai.classical_response(f, c['fc'], c['zc'])) + 2j * np.pi * f * c['dt'])
+    ax.loglog(f, dyn / c['eps_sf'], '-', color=K_, lw=1.2, label='classical-channel error')
+    ax.loglog(f, np.sqrt(1 + (f / fx) ** 2), '--', color=G2, lw=1.0, label='$[1+(f/f_x)^2]^{1/2}$')
+    ax.loglog(f, dyn / c['eps_sf'] * np.sqrt(cai.mz_gain2(f, 8e-3)) / 8e-3 ** 2 * np.abs(cai.isolator(f, 10.0)), ':',
+              color=K_, lw=1.2, label='with 10 Hz isolator, $T$ = 8 ms')
+    ax.plot([fx, fx], [0.1, np.sqrt(2)], color=G2, lw=0.7, zorder=0)
+    ax.text(fx * 0.9, 0.13, f'$f_x$ = {fx:.1f} Hz', ha='right', va='bottom', fontsize=7)
+    ax.set_xlim(0.1, 100)
+    ax.set_ylim(0.1, 60)
+    ax.set_xlabel('Frequency (Hz)')
+    ax.set_ylabel('Weight on specific force')
+    ax.legend(loc='upper left', fontsize=7)
+    ax = axs[1]
+    pts = R['summary']['station_index']['points']
+    J = np.logspace(np.log10(0.5), np.log10(40), 100)
+    ax.loglog(J, [1e3 * cai.tmax_from_index(j) for j in J], '-', color=G2, lw=1.0, zorder=1)
+    for name, mk in (('G19', 'o'), ('M12', 's')):
+        q = [x for x in pts if x['airframe'] == name]
+        ax.loglog([x['rms'] for x in q], [x['T_ms'] for x in q], mk, ms=3.6, mfc='white', mec=G2, mew=0.7, ls='none')
+        ax.loglog([x['J'] for x in q], [x['T_ms'] for x in q], mk, ms=3.6, mfc=K_, mec=K_, ls='none')
+    ax.set_xlim(0.45, 40)
+    ax.set_ylim(1.5, 14)
+    ax.set_xticks([0.5, 1, 2, 5, 10, 20])
+    ax.set_xticklabels(['0.5', '1', '2', '5', '10', '20'])
+    ax.set_yticks([2, 3, 5, 7, 10])
+    ax.set_yticklabels(['2', '3', '5', '7', '10'])
+    ax.minorticks_off()
+    ax.set_xlabel('Index $J$ or plain RMS of $f_z$ (m/s$^2$)')
+    ax.set_ylabel('Usable interrogation time $T_{\\max}$ (ms)')
+    hdl = [Line2D([], [], color=G2, lw=1.0)] + \
+          [Line2D([], [], marker=mk, color=K_, ls='none', ms=3.6) for mk in ('o', 's')] + \
+          [Line2D([], [], marker=mk, mfc='white', mec=G2, ls='none', ms=3.6) for mk in ('o', 's')]
+    ax.legend(hdl, ['closed form', 'index $J$, G19', 'index $J$, M12', 'plain RMS, G19', 'plain RMS, M12'], loc='upper right',
+              fontsize=7, handletextpad=0.5, labelspacing=0.3)
+    plabel(axs[0], '(a)', -0.16)
+    plabel(axs[1], '(b)', -0.14)
+    fig.tight_layout(w_pad=1.0)
+    return fig
+
+
+def fig9_design_maps(R):
     M1, M2, TN = R['map1'], R['map2'], R['tones']
-    fig, axs = plt.subplots(2, 2, figsize=(W2C, 3.8))
+    fig, axs = plt.subplots(2, 2, figsize=(W2C, 4.9))
     axs = axs.ravel()
     ax = axs[0]
     EE, SS = np.meshgrid(M1['eps'], M1['sig'])
@@ -285,7 +386,7 @@ def fig6_design_maps(R):
 
 
 def fig7_station_tmax(R):
-    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.35), sharey=True, gridspec_kw=dict(width_ratios=[10, 8]))
+    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.8), sharey=True, gridspec_kw=dict(width_ratios=[10, 8]))
     for ax, name in zip(axs, ('G19', 'M12')):
         m = R['models'][name]
         keys = af.STATION_ORDER[name]
@@ -313,9 +414,9 @@ def fig7_station_tmax(R):
     return fig
 
 
-def fig8_navigation(R):
+def fig10_navigation(R):
     NR, t, sx_cls = R['nav'], R['t_nav'], R['sx_cls']
-    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.45))
+    fig, axs = plt.subplots(1, 2, figsize=(W2C, 2.7))
     ax = axs[0]
     tmin = t / 60
     ax.semilogy(tmin, sx_cls, '-', color=G2, lw=1.4, label='classical accelerometer only')
@@ -354,6 +455,7 @@ def fig8_navigation(R):
 
 
 FIGURES = [('fig1_airframes', fig1_airframes), ('fig2_modes_G19', fig2_modes), ('fig3_station_psd', fig3_station_psd),
-           ('figS1_station_rms', figS1_station_rms), ('fig4_residual_budget', fig4_residual_budget),
-           ('fig5_contrast', fig5_contrast), ('fig6_design_maps', fig6_design_maps),
-           ('fig7_station_tmax', fig7_station_tmax), ('fig8_navigation', fig8_navigation)]
+           ('fig4_time_domain', fig4_time_domain), ('fig5_contrast', fig5_contrast),
+           ('fig6_residual_budget', fig6_residual_budget), ('fig7_station_tmax', fig7_station_tmax),
+           ('fig8_station_index', fig8_station_index), ('fig9_design_maps', fig9_design_maps),
+           ('fig10_navigation', fig10_navigation), ('figS1_station_rms', figS1_station_rms)]

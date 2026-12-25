@@ -96,11 +96,21 @@ def dryden(fgrid, V, sig, L=533.4, b=17.64):
     return np.vstack([Pu, Pv, Pw, Pp]).T * 2 * np.pi
 
 
-def station_psd(m, fgrid, rigid_only=False):
+def von_karman(fgrid, V, sig, L=762.0, b=17.64):
+    """One-sided von Karman spectra per Hz for u, v, w (MIL-F-8785C, L = 2500 ft); p as in dryden, at L = 1750 ft."""
+    om = 2 * np.pi * fgrid
+    x = (1.339 * L * om / V) ** 2
+    Pu = sig ** 2 * 2 * L / (np.pi * V) / (1 + x) ** (5 / 6)
+    Pv = sig ** 2 * L / (np.pi * V) * (1 + 8 / 3 * x) / (1 + x) ** (11 / 6)
+    Pp = dryden(fgrid, V, sig, b=b)[:, 3]
+    return np.vstack([Pu * 2 * np.pi, Pv * 2 * np.pi, Pv * 2 * np.pi, Pp]).T
+
+
+def station_psd(m, fgrid, rigid_only=False, spectrum=dryden, zeta=0.02):
     """Specific-force and rate PSDs (f x 6: fx fy fz wx wy wz) at every station for sigma = 1 m/s."""
-    prepare(m, rigid_only=rigid_only)
+    prepare(m, rigid_only=rigid_only, zeta=zeta)
     H = frf(m, fgrid, m.st)
-    Pd = dryden(fgrid, m.P['V'], 1.0, b=m.P['b_w'])
+    Pd = spectrum(fgrid, m.P['V'], 1.0, b=m.P['b_w'])
     return {k: np.einsum('fco,fc->fo', np.abs(H[k]) ** 2, Pd) for k in m.st}
 
 

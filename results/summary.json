@@ -5,7 +5,7 @@
    "bc": "cantilever",
    "fe_hz": 1.119182,
    "exact_hz": 1.119182,
-   "err_pct": 8e-06
+   "err_pct": 7e-06
   },
   {
    "axis": "x",
@@ -19,7 +19,7 @@
    "bc": "cantilever",
    "fe_hz": 1.119182,
    "exact_hz": 1.119182,
-   "err_pct": 8e-06
+   "err_pct": 7e-06
   },
   {
    "axis": "y",
@@ -33,7 +33,7 @@
    "bc": "cantilever",
    "fe_hz": 1.119182,
    "exact_hz": 1.119182,
-   "err_pct": 8e-06
+   "err_pct": 7e-06
   },
   {
    "axis": "z",
@@ -52,7 +52,7 @@
    "static_margin": 0.15027,
    "elastic_modes": [
     {
-     "f_hz": 5.513574,
+     "f_hz": 5.513575,
      "name": "symmetric wing bending"
     },
     {
@@ -60,7 +60,7 @@
      "name": "tailplane roll"
     },
     {
-     "f_hz": 8.633908,
+     "f_hz": 8.633909,
      "name": "fin torsion"
     },
     {
@@ -148,14 +148,14 @@
    "flight_modes": [
     {
      "kind": "longitudinal",
-     "type": "oscillatory",
-     "f_hz": 0.339566,
-     "zeta": 0.561495
+     "type": "aperiodic",
+     "rate": 0.09569
     },
     {
      "kind": "longitudinal",
-     "type": "aperiodic",
-     "rate": 0.09569
+     "type": "oscillatory",
+     "f_hz": 0.339566,
+     "zeta": 0.561495
     },
     {
      "kind": "lateral",
@@ -204,7 +204,7 @@
      "name": "fuselage vertical bending"
     },
     {
-     "f_hz": 9.665871,
+     "f_hz": 9.665872,
      "name": "wing in-plane bending"
     },
     {
@@ -224,7 +224,7 @@
      "name": "antisymmetric wing bending"
     },
     {
-     "f_hz": 19.208049,
+     "f_hz": 19.208048,
      "name": "fuselage lateral bending"
     }
    ],
@@ -392,7 +392,7 @@
    "W2": {
     "fz_2_100_flex": 1.464904,
     "fz_2_100_rigid": 0.374209,
-    "roll_rate_flex_deg": 1.540363,
+    "roll_rate_flex_deg": 1.540362,
     "roll_rate_rigid_deg": 1.122291,
     "pitch_rate_flex_deg": 0.410662,
     "pitch_rate_rigid_deg": 0.407438,
@@ -402,7 +402,7 @@
    "W3": {
     "fz_2_100_flex": 3.53001,
     "fz_2_100_rigid": 0.512077,
-    "roll_rate_flex_deg": 1.712547,
+    "roll_rate_flex_deg": 1.712546,
     "roll_rate_rigid_deg": 1.122291,
     "pitch_rate_flex_deg": 0.410945,
     "pitch_rate_rigid_deg": 0.407438,
@@ -474,7 +474,7 @@
    "W2": {
     "fz_2_100_flex": 1.066669,
     "fz_2_100_rigid": 0.330441,
-    "roll_rate_flex_deg": 2.31881,
+    "roll_rate_flex_deg": 2.318809,
     "roll_rate_rigid_deg": 1.546923,
     "pitch_rate_flex_deg": 0.990554,
     "pitch_rate_rigid_deg": 1.016312,
@@ -484,7 +484,7 @@
    "W3": {
     "fz_2_100_flex": 2.601581,
     "fz_2_100_rigid": 0.472474,
-    "roll_rate_flex_deg": 2.716421,
+    "roll_rate_flex_deg": 2.71642,
     "roll_rate_rigid_deg": 1.546923,
     "pitch_rate_flex_deg": 0.994073,
     "pitch_rate_rigid_deg": 1.016312,
@@ -1349,7 +1349,7 @@
     "30 Hz": 0.245121,
     "50 Hz": 1.250479,
     "worst_fn_hz": 5.917972,
-    "worst_value": 0.078295
+    "worst_value": 0.078294
    },
    "quarter": {
     "rigid": 2.378822,
@@ -1566,7 +1566,7 @@
       "wing": {
        "W1": 0.58067,
        "W2": 0.633585,
-       "W3": 0.86571
+       "W3": 0.865709
       }
      }
     },
@@ -1609,7 +1609,7 @@
      },
      "below 5 Hz": {
       "WB": 1.152307,
-      "fuselage_min": 1.1295,
+      "fuselage_min": 1.129499,
       "fuselage_min_station": "F1",
       "fuselage_max": 1.251801,
       "fuselage_max_station": "F7",
@@ -1666,14 +1666,14 @@
       "wing": {
        "W1": 2.32268,
        "W2": 2.534342,
-       "W3": 3.462838
+       "W3": 3.462837
       }
      }
     }
    },
    "modes": [
     {
-     "f_hz": 5.513574,
+     "f_hz": 5.513575,
      "name": "symmetric wing bending",
      "wb_over_w3": 0.048179,
      "fuselage_max_over_w3": 0.147888
@@ -1685,7 +1685,7 @@
      "fuselage_max_over_w3": 0.0
     },
     {
-     "f_hz": 8.633908,
+     "f_hz": 8.633909,
      "name": "fin torsion",
      "wb_over_w3": 0.0,
      "fuselage_max_over_w3": 0.0
@@ -1806,7 +1806,7 @@
       "wing": {
        "W1": 0.608101,
        "W2": 0.738656,
-       "W3": 1.352296
+       "W3": 1.352295
       }
      }
     },
@@ -1870,7 +1870,7 @@
       "wing": {
        "W1": 2.509385,
        "W2": 3.220435,
-       "W3": 5.898741
+       "W3": 5.89874
       }
      },
      "0.2-20 Hz": {
@@ -1882,7 +1882,7 @@
       "wing": {
        "W1": 1.778075,
        "W2": 2.673809,
-       "W3": 5.620019
+       "W3": 5.620018
       }
      },
      "below 1 Hz": {
@@ -1905,7 +1905,7 @@
       "fuselage_max_station": "F5",
       "wing": {
        "W1": 2.432406,
-       "W2": 2.954625,
+       "W2": 2.954624,
        "W3": 5.409182
       }
      }
@@ -1937,7 +1937,7 @@
      "fuselage_max_over_w3": 1.796585
     },
     {
-     "f_hz": 9.665871,
+     "f_hz": 9.665872,
      "name": "wing in-plane bending",
      "wb_over_w3": 0.007475,
      "fuselage_max_over_w3": 0.287183
@@ -1967,7 +1967,7 @@
      "fuselage_max_over_w3": 0.0
     },
     {
-     "f_hz": 19.208049,
+     "f_hz": 19.208048,
      "name": "fuselage lateral bending",
      "wb_over_w3": 0.0,
      "fuselage_max_over_w3": 0.0
@@ -2017,13 +2017,13 @@
   "G19 F1 sigma=1": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 25.802932,
+    "sa_ug": 25.802933,
     "avail": 0.999886,
     "final_m": 5.496814
    },
    "scheduled": {
     "T_ms": 10.895764,
-    "sa_ug": 25.478663,
+    "sa_ug": 25.478664,
     "avail": 0.999001,
     "final_m": 5.439456
    }
@@ -2031,13 +2031,13 @@
   "G19 F1 sigma=2": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 46.515956,
+    "sa_ug": 46.515957,
     "avail": 0.967551,
-    "final_m": 8.917136
+    "final_m": 8.917137
    },
    "scheduled": {
     "T_ms": 8.012305,
-    "sa_ug": 47.107418,
+    "sa_ug": 47.107419,
     "avail": 0.999003,
     "final_m": 8.895184
    }
@@ -2045,13 +2045,13 @@
   "G19 F1 sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 90.307838,
+    "sa_ug": 90.30784,
     "avail": 0.729267,
     "final_m": 15.126823
    },
    "scheduled": {
     "T_ms": 5.75072,
-    "sa_ug": 91.441725,
+    "sa_ug": 91.441726,
     "avail": 0.999004,
     "final_m": 13.843413
    }
@@ -2073,7 +2073,7 @@
   "G19 WB sigma=2": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 40.839772,
+    "sa_ug": 40.839773,
     "avail": 0.985165,
     "final_m": 8.034627
    },
@@ -2143,49 +2143,49 @@
   "G19 W3 sigma=1": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 87.012792,
+    "sa_ug": 87.012795,
     "avail": 0.746999,
     "final_m": 14.679618
    },
    "scheduled": {
     "T_ms": 5.840601,
-    "sa_ug": 88.634981,
+    "sa_ug": 88.634984,
     "avail": 0.999006,
-    "final_m": 13.579639
+    "final_m": 13.57964
    }
   },
   "G19 W3 sigma=2": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 172.584683,
+    "sa_ug": 172.584689,
     "avail": 0.435569,
-    "final_m": 27.79426
+    "final_m": 27.794261
    },
    "scheduled": {
     "T_ms": 4.149878,
-    "sa_ug": 175.560042,
+    "sa_ug": 175.560048,
     "avail": 0.999006,
-    "final_m": 20.843585
+    "final_m": 20.843586
    }
   },
   "G19 W3 sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 344.445147,
+    "sa_ug": 344.44516,
     "avail": 0.227217,
-    "final_m": 65.637153
+    "final_m": 65.637156
    },
    "scheduled": {
     "T_ms": 2.937708,
-    "sa_ug": 350.042627,
+    "sa_ug": 350.04264,
     "avail": 0.999016,
-    "final_m": 35.162587
+    "final_m": 35.162588
    }
   },
   "M12 F1 sigma=1": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 31.796512,
+    "sa_ug": 31.796513,
     "avail": 0.998254,
     "final_m": 6.554766
    },
@@ -2205,21 +2205,21 @@
    },
    "scheduled": {
     "T_ms": 7.084351,
-    "sa_ug": 60.241072,
+    "sa_ug": 60.241073,
     "avail": 0.999006,
-    "final_m": 10.583459
+    "final_m": 10.58346
    }
   },
   "M12 F1 sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 116.957838,
+    "sa_ug": 116.957839,
     "avail": 0.604888,
     "final_m": 18.820884
    },
    "scheduled": {
     "T_ms": 5.063257,
-    "sa_ug": 117.931057,
+    "sa_ug": 117.931059,
     "avail": 0.999007,
     "final_m": 16.173359
    }
@@ -2233,7 +2233,7 @@
    },
    "scheduled": {
     "T_ms": 9.858496,
-    "sa_ug": 31.124136,
+    "sa_ug": 31.124137,
     "avail": 0.999,
     "final_m": 6.438697
    }
@@ -2241,13 +2241,13 @@
   "M12 WB sigma=2": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 58.003394,
+    "sa_ug": 58.003395,
     "avail": 0.913658,
     "final_m": 10.632461
    },
    "scheduled": {
     "T_ms": 7.179089,
-    "sa_ug": 58.669106,
+    "sa_ug": 58.669107,
     "avail": 0.999005,
     "final_m": 10.394101
    }
@@ -2255,13 +2255,13 @@
   "M12 WB sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 113.833844,
+    "sa_ug": 113.833845,
     "avail": 0.617731,
     "final_m": 18.374503
    },
    "scheduled": {
     "T_ms": 5.133704,
-    "sa_ug": 114.729262,
+    "sa_ug": 114.729263,
     "avail": 0.999005,
     "final_m": 15.903135
    }
@@ -2269,13 +2269,13 @@
   "M12 F5 sigma=1": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 31.559724,
+    "sa_ug": 31.559725,
     "avail": 0.998388,
     "final_m": 6.514345
    },
    "scheduled": {
     "T_ms": 9.778333,
-    "sa_ug": 31.628359,
+    "sa_ug": 31.62836,
     "avail": 0.999003,
     "final_m": 6.524321
    }
@@ -2297,13 +2297,13 @@
   "M12 F5 sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 115.927149,
+    "sa_ug": 115.92715,
     "avail": 0.609077,
     "final_m": 18.673073
    },
    "scheduled": {
     "T_ms": 5.087549,
-    "sa_ug": 116.806287,
+    "sa_ug": 116.806288,
     "avail": 0.999007,
     "final_m": 16.078687
    }
@@ -2311,13 +2311,13 @@
   "M12 W3 sigma=1": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 63.984671,
+    "sa_ug": 63.98467,
     "avail": 0.879966,
     "final_m": 11.494865
    },
    "scheduled": {
     "T_ms": 6.817139,
-    "sa_ug": 65.076739,
+    "sa_ug": 65.076738,
     "avail": 0.999003,
     "final_m": 11.147294
    }
@@ -2325,29 +2325,29 @@
   "M12 W3 sigma=2": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 126.002862,
+    "sa_ug": 126.00286,
     "avail": 0.570082,
     "final_m": 20.142789
    },
    "scheduled": {
     "T_ms": 4.859204,
-    "sa_ug": 128.00535,
+    "sa_ug": 128.005348,
     "avail": 0.99901,
-    "final_m": 17.010726
+    "final_m": 17.010725
    }
   },
   "M12 W3 sigma=4": {
    "fixed10": {
     "T_ms": 10.0,
-    "sa_ug": 251.012855,
+    "sa_ug": 251.012852,
     "avail": 0.308051,
-    "final_m": 43.706878
+    "final_m": 43.706877
    },
    "scheduled": {
     "T_ms": 3.44541,
-    "sa_ug": 254.588977,
+    "sa_ug": 254.588974,
     "avail": 0.999011,
-    "final_m": 27.237286
+    "final_m": 27.237285
    }
   }
  },
@@ -2360,7 +2360,7 @@
   "G19 x0.7": {
    "modes_hz": [
     4.612988,
-    5.82753,
+    5.827531,
     7.223649,
     7.551656,
     8.028299,
@@ -2381,9 +2381,9 @@
   },
   "G19 x1.0": {
    "modes_hz": [
-    5.513574,
+    5.513575,
     6.965227,
-    8.633908,
+    8.633909,
     9.025951,
     9.595645,
     10.709594
@@ -2403,9 +2403,9 @@
   },
   "G19 x1.3": {
    "modes_hz": [
-    6.286443,
-    7.941576,
-    9.844167,
+    6.286442,
+    7.941577,
+    9.844168,
     10.291161,
     10.940711,
     12.210814
@@ -2425,10 +2425,10 @@
   },
   "M12 x0.7": {
    "modes_hz": [
-    2.089391,
+    2.08939,
     4.3692,
     4.798497,
-    5.901268,
+    5.901269,
     8.08705,
     8.555712
    ],
@@ -2449,7 +2449,7 @@
     5.222193,
     5.735302,
     7.053365,
-    9.665871,
+    9.665872,
     10.226032
    ],
    "tmax_ms": {
@@ -2465,11 +2465,11 @@
   },
   "M12 x1.3": {
    "modes_hz": [
-    2.84736,
+    2.847361,
     5.954216,
     6.53925,
-    8.042073,
-    11.020788,
+    8.042074,
+    11.020787,
     11.65947
    ],
    "tmax_ms": {
@@ -2481,6 +2481,1779 @@
     "W1": 6.010645,
     "W2": 4.582275,
     "W3": 3.265649
+   }
+  }
+ },
+ "spectrum_and_damping_ms": {
+  "G19": {
+   "F1": {
+    "von_karman_flex": 5.216296,
+    "von_karman_rigid": 7.234961,
+    "damping_1pct": 5.889185,
+    "damping_4pct": 6.63009
+   },
+   "F2": {
+    "von_karman_flex": 6.856006,
+    "von_karman_rigid": 7.516748,
+    "damping_1pct": 7.460876,
+    "damping_4pct": 7.796106
+   },
+   "F3": {
+    "von_karman_flex": 7.388,
+    "von_karman_rigid": 7.757239,
+    "damping_1pct": 7.84469,
+    "damping_4pct": 8.121619
+   },
+   "WB": {
+    "von_karman_flex": 7.203381,
+    "von_karman_rigid": 7.822827,
+    "damping_1pct": 7.679504,
+    "damping_4pct": 8.051172
+   },
+   "F5": {
+    "von_karman_flex": 7.198523,
+    "von_karman_rigid": 7.978296,
+    "damping_1pct": 7.640637,
+    "damping_4pct": 7.978296
+   },
+   "F6": {
+    "von_karman_flex": 7.011475,
+    "von_karman_rigid": 7.971008,
+    "damping_1pct": 7.524036,
+    "damping_4pct": 7.703796
+   },
+   "F7": {
+    "von_karman_flex": 5.711853,
+    "von_karman_rigid": 7.885986,
+    "damping_1pct": 6.379883,
+    "damping_4pct": 6.865723
+   },
+   "W1": {
+    "von_karman_flex": 5.658411,
+    "von_karman_rigid": 7.550757,
+    "damping_1pct": 6.341016,
+    "damping_4pct": 6.676245
+   },
+   "W2": {
+    "von_karman_flex": 3.32395,
+    "von_karman_rigid": 7.123218,
+    "damping_1pct": 3.982263,
+    "damping_4pct": 4.2349
+   },
+   "W3": {
+    "von_karman_flex": 2.153076,
+    "von_karman_rigid": 6.530493,
+    "damping_1pct": 2.549036,
+    "damping_4pct": 2.755518
+   }
+  },
+  "M12": {
+   "F1": {
+    "von_karman_flex": 5.298889,
+    "von_karman_rigid": 6.506201,
+    "damping_1pct": 6.034937,
+    "damping_4pct": 6.591223
+   },
+   "F2": {
+    "von_karman_flex": 6.4479,
+    "von_karman_rigid": 6.591223,
+    "damping_1pct": 6.880298,
+    "damping_4pct": 7.050342
+   },
+   "WB": {
+    "von_karman_flex": 5.920764,
+    "von_karman_rigid": 6.649524,
+    "damping_1pct": 6.60094,
+    "damping_4pct": 6.853577
+   },
+   "F4": {
+    "von_karman_flex": 5.099695,
+    "von_karman_rigid": 6.673816,
+    "damping_1pct": 5.981494,
+    "damping_4pct": 6.4479
+   },
+   "F5": {
+    "von_karman_flex": 6.178259,
+    "von_karman_rigid": 6.637378,
+    "damping_1pct": 6.705396,
+    "damping_4pct": 6.919165
+   },
+   "W1": {
+    "von_karman_flex": 4.412231,
+    "von_karman_rigid": 6.581506,
+    "damping_1pct": 5.369336,
+    "damping_4pct": 6.032507
+   },
+   "W2": {
+    "von_karman_flex": 3.078601,
+    "von_karman_rigid": 6.379883,
+    "damping_1pct": 3.911816,
+    "damping_4pct": 4.53855
+   },
+   "W3": {
+    "von_karman_flex": 2.349841,
+    "von_karman_rigid": 6.034937,
+    "damping_1pct": 2.988721,
+    "damping_4pct": 3.408972
+   }
+  }
+ },
+ "station_index": {
+  "corner_frequency_hz": 2.80812,
+  "nominal": {
+   "index_error_pct": [
+    0.08293,
+    2.304392
+   ],
+   "plain_rms_error_pct": [
+    15.676447,
+    95.456826
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "isolator 3 Hz": {
+   "index_error_pct": [
+    0.199746,
+    2.05565
+   ],
+   "plain_rms_error_pct": [
+    7.739865,
+    62.707968
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "isolator 5 Hz": {
+   "index_error_pct": [
+    0.039171,
+    1.73021
+   ],
+   "plain_rms_error_pct": [
+    19.026413,
+    99.696544
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "isolator 7 Hz": {
+   "index_error_pct": [
+    0.07896,
+    1.924988
+   ],
+   "plain_rms_error_pct": [
+    17.32563,
+    118.669467
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 0.99403
+   },
+   "corner_hz": 2.80812
+  },
+  "isolator 15 Hz": {
+   "index_error_pct": [
+    0.057856,
+    4.573864
+   ],
+   "plain_rms_error_pct": [
+    15.255465,
+    89.848971
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "isolator 20 Hz": {
+   "index_error_pct": [
+    0.134649,
+    13.672392
+   ],
+   "plain_rms_error_pct": [
+    24.588254,
+    85.199601
+   ],
+   "rank_correlation": {
+    "G19": 0.987879,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "rigid mount, 0.1 g": {
+   "index_error_pct": [
+    12.325653,
+    56.156333
+   ],
+   "plain_rms_error_pct": [
+    66.692193,
+    108.025503
+   ],
+   "rank_correlation": {
+    "G19": 0.987879,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "rigid mount, 0.01 g": {
+   "index_error_pct": [
+    -3.842661,
+    1.5411
+   ],
+   "plain_rms_error_pct": [
+    10.714928,
+    71.630949
+   ],
+   "rank_correlation": {
+    "G19": 0.984807,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "eps = delta = 1e-4": {
+   "index_error_pct": [
+    0.033474,
+    4.494724
+   ],
+   "plain_rms_error_pct": [
+    58.714286,
+    226.195875
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 0.93604
+  },
+  "eps = delta = 1e-3": {
+   "index_error_pct": [
+    0.008393,
+    0.570743
+   ],
+   "plain_rms_error_pct": [
+    5.59056,
+    35.11942
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 9.3604
+  },
+  "eta = 1 %": {
+   "index_error_pct": [
+    0.051864,
+    2.420629
+   ],
+   "plain_rms_error_pct": [
+    9.731187,
+    57.041901
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 5.025151
+  },
+  "eta = 4 %": {
+   "index_error_pct": [
+    0.041354,
+    2.290438
+   ],
+   "plain_rms_error_pct": [
+    32.401248,
+    160.342217
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 1.491797
+  },
+  "noise 1 ug": {
+   "index_error_pct": [
+    -0.084987,
+    0.831208
+   ],
+   "plain_rms_error_pct": [
+    14.010706,
+    95.27657
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "noise 5 ug": {
+   "index_error_pct": [
+    0.373119,
+    12.022235
+   ],
+   "plain_rms_error_pct": [
+    26.401756,
+    95.999595
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "von Karman": {
+   "index_error_pct": [
+    0.038651,
+    1.671719
+   ],
+   "plain_rms_error_pct": [
+    24.633249,
+    119.057267
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "fore-aft axis": {
+   "index_error_pct": [
+    0.235889,
+    3.106545
+   ],
+   "plain_rms_error_pct": [
+    27.144363,
+    254.857113
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "sigma_w = 1 m/s": {
+   "index_error_pct": [
+    0.142922,
+    6.375863
+   ],
+   "plain_rms_error_pct": [
+    20.280094,
+    95.550087
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "sigma_w = 4 m/s": {
+   "index_error_pct": [
+    0.031802,
+    0.817938
+   ],
+   "plain_rms_error_pct": [
+    13.995701,
+    95.380183
+   ],
+   "rank_correlation": {
+    "G19": 1.0,
+    "M12": 1.0
+   },
+   "corner_hz": 2.80812
+  },
+  "points": [
+   {
+    "airframe": "G19",
+    "station": "F1",
+    "sigma_w": 2.0,
+    "T_ms": 6.229272,
+    "J": 2.502643,
+    "rms": 1.215577
+   },
+   {
+    "airframe": "G19",
+    "station": "F2",
+    "sigma_w": 2.0,
+    "T_ms": 7.609058,
+    "J": 1.640958,
+    "rms": 1.166854
+   },
+   {
+    "airframe": "G19",
+    "station": "F3",
+    "sigma_w": 2.0,
+    "T_ms": 7.980725,
+    "J": 1.482105,
+    "rms": 1.159251
+   },
+   {
+    "airframe": "G19",
+    "station": "WB",
+    "sigma_w": 2.0,
+    "T_ms": 7.868982,
+    "J": 1.528544,
+    "rms": 1.164148
+   },
+   {
+    "airframe": "G19",
+    "station": "F5",
+    "sigma_w": 2.0,
+    "T_ms": 7.81554,
+    "J": 1.551913,
+    "rms": 1.201421
+   },
+   {
+    "airframe": "G19",
+    "station": "F6",
+    "sigma_w": 2.0,
+    "T_ms": 7.604199,
+    "J": 1.643472,
+    "rms": 1.243321
+   },
+   {
+    "airframe": "G19",
+    "station": "F7",
+    "sigma_w": 2.0,
+    "T_ms": 6.613086,
+    "J": 2.21022,
+    "rms": 1.29336
+   },
+   {
+    "airframe": "G19",
+    "station": "W1",
+    "sigma_w": 2.0,
+    "T_ms": 6.496484,
+    "J": 2.299976,
+    "rms": 1.214095
+   },
+   {
+    "airframe": "G19",
+    "station": "W2",
+    "sigma_w": 2.0,
+    "T_ms": 4.079431,
+    "J": 5.917621,
+    "rms": 1.870142
+   },
+   {
+    "airframe": "G19",
+    "station": "W3",
+    "sigma_w": 2.0,
+    "T_ms": 2.631628,
+    "J": 14.238912,
+    "rms": 3.734232
+   },
+   {
+    "airframe": "M12",
+    "station": "F1",
+    "sigma_w": 2.0,
+    "T_ms": 6.294861,
+    "J": 2.440624,
+    "rms": 1.252836
+   },
+   {
+    "airframe": "M12",
+    "station": "F2",
+    "sigma_w": 2.0,
+    "T_ms": 6.96532,
+    "J": 1.974377,
+    "rms": 1.224171
+   },
+   {
+    "airframe": "M12",
+    "station": "WB",
+    "sigma_w": 2.0,
+    "T_ms": 6.719971,
+    "J": 2.1315,
+    "rms": 1.2392
+   },
+   {
+    "airframe": "M12",
+    "station": "F4",
+    "sigma_w": 2.0,
+    "T_ms": 6.192834,
+    "J": 2.529505,
+    "rms": 1.271009
+   },
+   {
+    "airframe": "M12",
+    "station": "F5",
+    "sigma_w": 2.0,
+    "T_ms": 6.81228,
+    "J": 2.070881,
+    "rms": 1.290622
+   },
+   {
+    "airframe": "M12",
+    "station": "W1",
+    "sigma_w": 2.0,
+    "T_ms": 5.655981,
+    "J": 3.056919,
+    "rms": 1.254693
+   },
+   {
+    "airframe": "M12",
+    "station": "W2",
+    "sigma_w": 2.0,
+    "T_ms": 4.169312,
+    "J": 5.673421,
+    "rms": 1.610218
+   },
+   {
+    "airframe": "M12",
+    "station": "W3",
+    "sigma_w": 2.0,
+    "T_ms": 3.161194,
+    "J": 9.870288,
+    "rms": 2.94937
+   },
+   {
+    "airframe": "G19",
+    "station": "F1",
+    "sigma_w": 1.0,
+    "T_ms": 8.656042,
+    "J": 1.251321,
+    "rms": 0.607789
+   },
+   {
+    "airframe": "G19",
+    "station": "F2",
+    "sigma_w": 1.0,
+    "T_ms": 10.402637,
+    "J": 0.820479,
+    "rms": 0.583427
+   },
+   {
+    "airframe": "G19",
+    "station": "F3",
+    "sigma_w": 1.0,
+    "T_ms": 10.854468,
+    "J": 0.741052,
+    "rms": 0.579626
+   },
+   {
+    "airframe": "G19",
+    "station": "WB",
+    "sigma_w": 1.0,
+    "T_ms": 10.72572,
+    "J": 0.764272,
+    "rms": 0.582074
+   },
+   {
+    "airframe": "G19",
+    "station": "F5",
+    "sigma_w": 1.0,
+    "T_ms": 10.660132,
+    "J": 0.775957,
+    "rms": 0.60071
+   },
+   {
+    "airframe": "G19",
+    "station": "F6",
+    "sigma_w": 1.0,
+    "T_ms": 10.395349,
+    "J": 0.821736,
+    "rms": 0.621661
+   },
+   {
+    "airframe": "G19",
+    "station": "F7",
+    "sigma_w": 1.0,
+    "T_ms": 9.158887,
+    "J": 1.10511,
+    "rms": 0.64668
+   },
+   {
+    "airframe": "G19",
+    "station": "W1",
+    "sigma_w": 1.0,
+    "T_ms": 9.017993,
+    "J": 1.149988,
+    "rms": 0.607048
+   },
+   {
+    "airframe": "G19",
+    "station": "W2",
+    "sigma_w": 1.0,
+    "T_ms": 5.745862,
+    "J": 2.958811,
+    "rms": 0.935071
+   },
+   {
+    "airframe": "G19",
+    "station": "W3",
+    "sigma_w": 1.0,
+    "T_ms": 3.71991,
+    "J": 7.119456,
+    "rms": 1.867116
+   },
+   {
+    "airframe": "M12",
+    "station": "F1",
+    "sigma_w": 1.0,
+    "T_ms": 8.733777,
+    "J": 1.220312,
+    "rms": 0.626418
+   },
+   {
+    "airframe": "M12",
+    "station": "F2",
+    "sigma_w": 1.0,
+    "T_ms": 9.591284,
+    "J": 0.987189,
+    "rms": 0.612085
+   },
+   {
+    "airframe": "M12",
+    "station": "WB",
+    "sigma_w": 1.0,
+    "T_ms": 9.285205,
+    "J": 1.06575,
+    "rms": 0.6196
+   },
+   {
+    "airframe": "M12",
+    "station": "F4",
+    "sigma_w": 1.0,
+    "T_ms": 8.607458,
+    "J": 1.264753,
+    "rms": 0.635505
+   },
+   {
+    "airframe": "M12",
+    "station": "F5",
+    "sigma_w": 1.0,
+    "T_ms": 9.401807,
+    "J": 1.035441,
+    "rms": 0.645311
+   },
+   {
+    "airframe": "M12",
+    "station": "W1",
+    "sigma_w": 1.0,
+    "T_ms": 7.907849,
+    "J": 1.52846,
+    "rms": 0.627346
+   },
+   {
+    "airframe": "M12",
+    "station": "W2",
+    "sigma_w": 1.0,
+    "T_ms": 5.877039,
+    "J": 2.836711,
+    "rms": 0.805109
+   },
+   {
+    "airframe": "M12",
+    "station": "W3",
+    "sigma_w": 1.0,
+    "T_ms": 4.465674,
+    "J": 4.935144,
+    "rms": 1.474685
+   },
+   {
+    "airframe": "G19",
+    "station": "F1",
+    "sigma_w": 4.0,
+    "T_ms": 4.429236,
+    "J": 5.005286,
+    "rms": 2.431155
+   },
+   {
+    "airframe": "G19",
+    "station": "F2",
+    "sigma_w": 4.0,
+    "T_ms": 5.4495,
+    "J": 3.281916,
+    "rms": 2.333707
+   },
+   {
+    "airframe": "G19",
+    "station": "F3",
+    "sigma_w": 4.0,
+    "T_ms": 5.726428,
+    "J": 2.964209,
+    "rms": 2.318502
+   },
+   {
+    "airframe": "G19",
+    "station": "WB",
+    "sigma_w": 4.0,
+    "T_ms": 5.641406,
+    "J": 3.057087,
+    "rms": 2.328296
+   },
+   {
+    "airframe": "G19",
+    "station": "F5",
+    "sigma_w": 4.0,
+    "T_ms": 5.60011,
+    "J": 3.103826,
+    "rms": 2.402842
+   },
+   {
+    "airframe": "G19",
+    "station": "F6",
+    "sigma_w": 4.0,
+    "T_ms": 5.444641,
+    "J": 3.286943,
+    "rms": 2.486642
+   },
+   {
+    "airframe": "G19",
+    "station": "F7",
+    "sigma_w": 4.0,
+    "T_ms": 4.711023,
+    "J": 4.420441,
+    "rms": 2.586721
+   },
+   {
+    "airframe": "G19",
+    "station": "W1",
+    "sigma_w": 4.0,
+    "T_ms": 4.623572,
+    "J": 4.599953,
+    "rms": 2.428191
+   },
+   {
+    "airframe": "G19",
+    "station": "W2",
+    "sigma_w": 4.0,
+    "T_ms": 2.886694,
+    "J": 11.835242,
+    "rms": 3.740284
+   },
+   {
+    "airframe": "G19",
+    "station": "W3",
+    "sigma_w": 4.0,
+    "T_ms": 1.861572,
+    "J": 28.477823,
+    "rms": 7.468464
+   },
+   {
+    "airframe": "M12",
+    "station": "F1",
+    "sigma_w": 4.0,
+    "T_ms": 4.482678,
+    "J": 4.881248,
+    "rms": 2.505671
+   },
+   {
+    "airframe": "M12",
+    "station": "F2",
+    "sigma_w": 4.0,
+    "T_ms": 4.973376,
+    "J": 3.948755,
+    "rms": 2.448342
+   },
+   {
+    "airframe": "M12",
+    "station": "WB",
+    "sigma_w": 4.0,
+    "T_ms": 4.791187,
+    "J": 4.263,
+    "rms": 2.478401
+   },
+   {
+    "airframe": "M12",
+    "station": "F4",
+    "sigma_w": 4.0,
+    "T_ms": 4.404944,
+    "J": 5.05901,
+    "rms": 2.542019
+   },
+   {
+    "airframe": "M12",
+    "station": "F5",
+    "sigma_w": 4.0,
+    "T_ms": 4.859204,
+    "J": 4.141763,
+    "rms": 2.581243
+   },
+   {
+    "airframe": "M12",
+    "station": "W1",
+    "sigma_w": 4.0,
+    "T_ms": 4.013843,
+    "J": 6.113839,
+    "rms": 2.509385
+   },
+   {
+    "airframe": "M12",
+    "station": "W2",
+    "sigma_w": 4.0,
+    "T_ms": 2.949854,
+    "J": 11.346842,
+    "rms": 3.220435
+   },
+   {
+    "airframe": "M12",
+    "station": "W3",
+    "sigma_w": 4.0,
+    "T_ms": 2.235669,
+    "J": 19.740576,
+    "rms": 5.89874
+   }
+  ]
+ },
+ "motion_simulator": {
+  "airborne": {
+   "low_part_T10": 0.041297,
+   "broadband_part_T10": 0.235471,
+   "predicted_isolated_T10_zeta0.1": 0.07862,
+   "predicted_isolated_T20_zeta0.1": 0.22448,
+   "predicted_isolated_T10_zeta0.2": 0.076237,
+   "predicted_isolated_T20_zeta0.2": 0.205493,
+   "predicted_isolated_T10_zeta0.3": 0.076919,
+   "predicted_isolated_T20_zeta0.3": 0.198539,
+   "measured_isolated_T10": 0.121,
+   "measured_rigid_T10": 0.246,
+   "measured_isolated_T20": 0.152,
+   "measured_rigid_T20": 0.315
+  },
+  "marine": {
+   "low_part_T10": 0.057623,
+   "broadband_part_T10": 0.255225,
+   "predicted_isolated_T10_zeta0.1": 0.094572,
+   "predicted_isolated_T20_zeta0.1": 0.304699,
+   "predicted_isolated_T10_zeta0.2": 0.089798,
+   "predicted_isolated_T20_zeta0.2": 0.276723,
+   "predicted_isolated_T10_zeta0.3": 0.089455,
+   "predicted_isolated_T20_zeta0.3": 0.265522,
+   "measured_isolated_T10": 0.113,
+   "measured_rigid_T10": 0.268,
+   "measured_isolated_T20": 0.119,
+   "measured_rigid_T20": 0.369
+  }
+ },
+ "time_domain": [
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 4.0,
+   "spectral_rms": 0.12906,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.128079,
+   "rms_ci": [
+    0.127491,
+    0.128691
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 307.9013,
+   "kurtosis": 2.994131
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 6.0,
+   "spectral_rms": 0.281931,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.279849,
+   "rms_ci": [
+    0.278496,
+    0.281301
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 692.589051,
+   "kurtosis": 2.989858
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 7.0,
+   "spectral_rms": 0.380137,
+   "spectral_p_amb": 3.6e-05,
+   "shots": 260200,
+   "rms": 0.377368,
+   "rms_ci": [
+    0.375512,
+    0.379309
+   ],
+   "p_amb": 3.5e-05,
+   "p_amb_ci": [
+    1.2e-05,
+    6.1e-05
+   ],
+   "total_rms": 942.52581,
+   "kurtosis": 2.990531
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 7.868982,
+   "spectral_rms": 0.477167,
+   "spectral_p_amb": 0.000995,
+   "shots": 260200,
+   "rms": 0.473705,
+   "rms_ci": [
+    0.471381,
+    0.476184
+   ],
+   "p_amb": 0.000965,
+   "p_amb_ci": [
+    0.000838,
+    0.001095
+   ],
+   "total_rms": 1190.858669,
+   "kurtosis": 2.990434
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 9.0,
+   "spectral_rms": 0.619625,
+   "spectral_p_amb": 0.011242,
+   "shots": 260200,
+   "rms": 0.615124,
+   "rms_ci": [
+    0.612104,
+    0.618383
+   ],
+   "p_amb": 0.010492,
+   "p_amb_ci": [
+    0.01,
+    0.011003
+   ],
+   "total_rms": 1557.404838,
+   "kurtosis": 2.992115
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 10.0,
+   "spectral_rms": 0.760701,
+   "spectral_p_amb": 0.038929,
+   "shots": 260200,
+   "rms": 0.755114,
+   "rms_ci": [
+    0.751371,
+    0.759124
+   ],
+   "p_amb": 0.037383,
+   "p_amb_ci": [
+    0.036399,
+    0.038463
+   ],
+   "total_rms": 1922.2581,
+   "kurtosis": 2.99357
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 12.0,
+   "spectral_rms": 1.084955,
+   "spectral_p_amb": 0.147673,
+   "shots": 260200,
+   "rms": 1.076672,
+   "rms_ci": [
+    1.07125,
+    1.08238
+   ],
+   "p_amb": 0.144808,
+   "p_amb_ci": [
+    0.142513,
+    0.147176
+   ],
+   "total_rms": 2766.53695,
+   "kurtosis": 2.994688
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 3.0,
+   "spectral_rms": 0.321017,
+   "spectral_p_amb": 1e-06,
+   "shots": 260200,
+   "rms": 0.322057,
+   "rms_ci": [
+    0.321195,
+    0.3229
+   ],
+   "p_amb": 4e-06,
+   "p_amb_ci": [
+    0.0,
+    1.2e-05
+   ],
+   "total_rms": 171.401748,
+   "kurtosis": 3.019683
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 4.0,
+   "spectral_rms": 0.385134,
+   "spectral_p_amb": 4.5e-05,
+   "shots": 260200,
+   "rms": 0.385134,
+   "rms_ci": [
+    0.383976,
+    0.386303
+   ],
+   "p_amb": 5.8e-05,
+   "p_amb_ci": [
+    3.1e-05,
+    9.2e-05
+   ],
+   "total_rms": 303.292065,
+   "kurtosis": 2.994014
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 5.0,
+   "spectral_rms": 0.449653,
+   "spectral_p_amb": 0.000477,
+   "shots": 260200,
+   "rms": 0.449033,
+   "rms_ci": [
+    0.447669,
+    0.450334
+   ],
+   "p_amb": 0.000365,
+   "p_amb_ci": [
+    0.000296,
+    0.00043
+   ],
+   "total_rms": 472.467147,
+   "kurtosis": 2.981766
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 5.410632,
+   "spectral_rms": 0.477345,
+   "spectral_p_amb": 0.000999,
+   "shots": 260200,
+   "rms": 0.476161,
+   "rms_ci": [
+    0.474753,
+    0.477478
+   ],
+   "p_amb": 0.00083,
+   "p_amb_ci": [
+    0.000723,
+    0.000938
+   ],
+   "total_rms": 552.735779,
+   "kurtosis": 2.990762
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 6.0,
+   "spectral_rms": 0.518885,
+   "spectral_p_amb": 0.002468,
+   "shots": 260200,
+   "rms": 0.517198,
+   "rms_ci": [
+    0.515724,
+    0.518716
+   ],
+   "p_amb": 0.002475,
+   "p_amb_ci": [
+    0.002267,
+    0.002679
+   ],
+   "total_rms": 678.964484,
+   "kurtosis": 2.997807
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 8.0,
+   "spectral_rms": 0.681474,
+   "spectral_p_amb": 0.021167,
+   "shots": 260200,
+   "rms": 0.679126,
+   "rms_ci": [
+    0.677085,
+    0.681108
+   ],
+   "p_amb": 0.020819,
+   "p_amb_ci": [
+    0.020265,
+    0.021399
+   ],
+   "total_rms": 1204.048573,
+   "kurtosis": 3.000136
+  },
+  {
+   "airframe": "G19",
+   "station": "WB",
+   "mount": "rigid",
+   "T_ms": 10.0,
+   "spectral_rms": 0.887045,
+   "spectral_p_amb": 0.076591,
+   "shots": 260200,
+   "rms": 0.88157,
+   "rms_ci": [
+    0.878243,
+    0.885157
+   ],
+   "p_amb": 0.074527,
+   "p_amb_ci": [
+    0.073278,
+    0.075822
+   ],
+   "total_rms": 1878.411612,
+   "kurtosis": 2.994216
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 3.0,
+   "spectral_rms": 0.113839,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.113997,
+   "rms_ci": [
+    0.113586,
+    0.114436
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 199.213493,
+   "kurtosis": 2.97858
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 4.0,
+   "spectral_rms": 0.199951,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.200177,
+   "rms_ci": [
+    0.199465,
+    0.200935
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 354.034616,
+   "kurtosis": 2.979136
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 5.0,
+   "spectral_rms": 0.30988,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.310132,
+   "rms_ci": [
+    0.309037,
+    0.3113
+   ],
+   "p_amb": 4e-06,
+   "p_amb_ci": [
+    0.0,
+    1.2e-05
+   ],
+   "total_rms": 552.923432,
+   "kurtosis": 2.980299
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 6.229272,
+   "spectral_rms": 0.47734,
+   "spectral_p_amb": 0.000999,
+   "shots": 260200,
+   "rms": 0.477611,
+   "rms_ci": [
+    0.475954,
+    0.47939
+   ],
+   "p_amb": 0.000872,
+   "p_amb_ci": [
+    0.000753,
+    0.000984
+   ],
+   "total_rms": 857.584079,
+   "kurtosis": 2.981258
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 7.0,
+   "spectral_rms": 0.600326,
+   "spectral_p_amb": 0.008882,
+   "shots": 260200,
+   "rms": 0.60062,
+   "rms_ci": [
+    0.598487,
+    0.602864
+   ],
+   "p_amb": 0.008839,
+   "p_amb_ci": [
+    0.008459,
+    0.009228
+   ],
+   "total_rms": 1082.343531,
+   "kurtosis": 2.980884
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 8.0,
+   "spectral_rms": 0.78031,
+   "spectral_p_amb": 0.04411,
+   "shots": 260200,
+   "rms": 0.78054,
+   "rms_ci": [
+    0.777741,
+    0.783507
+   ],
+   "p_amb": 0.043816,
+   "p_amb_ci": [
+    0.042882,
+    0.044773
+   ],
+   "total_rms": 1412.524733,
+   "kurtosis": 2.981362
+  },
+  {
+   "airframe": "G19",
+   "station": "F1",
+   "mount": "10 Hz",
+   "T_ms": 10.0,
+   "spectral_rms": 1.208196,
+   "spectral_p_amb": 0.193561,
+   "shots": 260200,
+   "rms": 1.208067,
+   "rms_ci": [
+    1.203753,
+    1.212629
+   ],
+   "p_amb": 0.19442,
+   "p_amb_ci": [
+    0.192586,
+    0.196364
+   ],
+   "total_rms": 2202.749806,
+   "kurtosis": 2.98218
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 1.5,
+   "spectral_rms": 0.155192,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.155843,
+   "rms_ci": [
+    0.155488,
+    0.156225
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 199.91094,
+   "kurtosis": 3.007495
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 2.0,
+   "spectral_rms": 0.275599,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.276742,
+   "rms_ci": [
+    0.276125,
+    0.277413
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 355.299243,
+   "kurtosis": 3.009046
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 2.631628,
+   "spectral_rms": 0.47661,
+   "spectral_p_amb": 0.000982,
+   "shots": 260200,
+   "rms": 0.478638,
+   "rms_ci": [
+    0.477567,
+    0.479782
+   ],
+   "p_amb": 0.001007,
+   "p_amb_ci": [
+    0.000895,
+    0.001122
+   ],
+   "total_rms": 614.873792,
+   "kurtosis": 3.009724
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 3.0,
+   "spectral_rms": 0.618972,
+   "spectral_p_amb": 0.011157,
+   "shots": 260200,
+   "rms": 0.621647,
+   "rms_ci": [
+    0.620252,
+    0.62315
+   ],
+   "p_amb": 0.011637,
+   "p_amb_ci": [
+    0.011214,
+    0.012049
+   ],
+   "total_rms": 798.815883,
+   "kurtosis": 3.009854
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 3.5,
+   "spectral_rms": 0.841716,
+   "spectral_p_amb": 0.062016,
+   "shots": 260200,
+   "rms": 0.845388,
+   "rms_ci": [
+    0.843433,
+    0.847409
+   ],
+   "p_amb": 0.063232,
+   "p_amb_ci": [
+    0.062356,
+    0.064162
+   ],
+   "total_rms": 1086.750362,
+   "kurtosis": 3.009861
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 4.0,
+   "spectral_rms": 1.098313,
+   "spectral_p_amb": 0.152662,
+   "shots": 260200,
+   "rms": 1.103116,
+   "rms_ci": [
+    1.100525,
+    1.105746
+   ],
+   "p_amb": 0.154347,
+   "p_amb_ci": [
+    0.153086,
+    0.155592
+   ],
+   "total_rms": 1418.641445,
+   "kurtosis": 3.009865
+  },
+  {
+   "airframe": "G19",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 5.0,
+   "spectral_rms": 1.712384,
+   "spectral_p_amb": 0.358977,
+   "shots": 260200,
+   "rms": 1.719765,
+   "rms_ci": [
+    1.7157,
+    1.723795
+   ],
+   "p_amb": 0.360304,
+   "p_amb_ci": [
+    0.358647,
+    0.361925
+   ],
+   "total_rms": 2213.69801,
+   "kurtosis": 3.01018
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 3.0,
+   "spectral_rms": 0.098624,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.097169,
+   "rms_ci": [
+    0.095587,
+    0.098788
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 184.776242,
+   "kurtosis": 2.994273
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 4.0,
+   "spectral_rms": 0.17267,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.170045,
+   "rms_ci": [
+    0.167182,
+    0.17296
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 328.416556,
+   "kurtosis": 2.998344
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 5.0,
+   "spectral_rms": 0.267149,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.262909,
+   "rms_ci": [
+    0.258365,
+    0.267532
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 513.018746,
+   "kurtosis": 3.001411
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 6.0,
+   "spectral_rms": 0.381968,
+   "spectral_p_amb": 3.9e-05,
+   "shots": 260200,
+   "rms": 0.375617,
+   "rms_ci": [
+    0.369065,
+    0.382349
+   ],
+   "p_amb": 2.3e-05,
+   "p_amb_ci": [
+    0.0,
+    5.4e-05
+   ],
+   "total_rms": 738.532754,
+   "kurtosis": 3.00253
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 6.719971,
+   "spectral_rms": 0.477166,
+   "spectral_p_amb": 0.000995,
+   "shots": 260200,
+   "rms": 0.468995,
+   "rms_ci": [
+    0.460789,
+    0.477505
+   ],
+   "p_amb": 0.000842,
+   "p_amb_ci": [
+    0.000611,
+    0.001084
+   ],
+   "total_rms": 926.176484,
+   "kurtosis": 3.002186
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 8.0,
+   "spectral_rms": 0.672171,
+   "spectral_p_amb": 0.019444,
+   "shots": 260200,
+   "rms": 0.660216,
+   "rms_ci": [
+    0.648626,
+    0.672231
+   ],
+   "p_amb": 0.017529,
+   "p_amb_ci": [
+    0.0154,
+    0.019739
+   ],
+   "total_rms": 1312.061832,
+   "kurtosis": 3.000705
+  },
+  {
+   "airframe": "M12",
+   "station": "WB",
+   "mount": "10 Hz",
+   "T_ms": 10.0,
+   "spectral_rms": 1.042248,
+   "spectral_p_amb": 0.131779,
+   "shots": 260200,
+   "rms": 1.022822,
+   "rms_ci": [
+    1.004533,
+    1.04152
+   ],
+   "p_amb": 0.124354,
+   "p_amb_ci": [
+    0.117459,
+    0.131193
+   ],
+   "total_rms": 2048.479186,
+   "kurtosis": 2.999622
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 1.5,
+   "spectral_rms": 0.107909,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.108508,
+   "rms_ci": [
+    0.107998,
+    0.109041
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 141.156436,
+   "kurtosis": 2.998611
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 2.0,
+   "spectral_rms": 0.191476,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.192583,
+   "rms_ci": [
+    0.191675,
+    0.193524
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 250.8603,
+   "kurtosis": 3.000009
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 2.5,
+   "spectral_rms": 0.298741,
+   "spectral_p_amb": 0.0,
+   "shots": 260200,
+   "rms": 0.300521,
+   "rms_ci": [
+    0.299088,
+    0.302013
+   ],
+   "p_amb": 0.0,
+   "p_amb_ci": [
+    0.0,
+    0.0
+   ],
+   "total_rms": 391.809808,
+   "kurtosis": 3.00171
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 3.161194,
+   "spectral_rms": 0.476836,
+   "spectral_p_amb": 0.000987,
+   "shots": 260200,
+   "rms": 0.479649,
+   "rms_ci": [
+    0.477339,
+    0.482081
+   ],
+   "p_amb": 0.001099,
+   "p_amb_ci": [
+    0.000968,
+    0.001238
+   ],
+   "total_rms": 625.979556,
+   "kurtosis": 3.003779
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 3.5,
+   "spectral_rms": 0.584022,
+   "spectral_p_amb": 0.007153,
+   "shots": 260200,
+   "rms": 0.587554,
+   "rms_ci": [
+    0.584728,
+    0.59056
+   ],
+   "p_amb": 0.007667,
+   "p_amb_ci": [
+    0.007237,
+    0.008125
+   ],
+   "total_rms": 767.164377,
+   "kurtosis": 3.004645
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 4.0,
+   "spectral_rms": 0.761819,
+   "spectral_p_amb": 0.039217,
+   "shots": 260200,
+   "rms": 0.766405,
+   "rms_ci": [
+    0.762749,
+    0.770339
+   ],
+   "p_amb": 0.040592,
+   "p_amb_ci": [
+    0.039512,
+    0.041695
+   ],
+   "total_rms": 1001.397435,
+   "kurtosis": 3.005794
+  },
+  {
+   "airframe": "M12",
+   "station": "W3",
+   "mount": "10 Hz",
+   "T_ms": 5.0,
+   "spectral_rms": 1.187043,
+   "spectral_p_amb": 0.18574,
+   "shots": 260200,
+   "rms": 1.194125,
+   "rms_ci": [
+    1.188396,
+    1.200306
+   ],
+   "p_amb": 0.18844,
+   "p_amb_ci": [
+    0.186064,
+    0.190965
+   ],
+   "total_rms": 1562.450755,
+   "kurtosis": 3.007915
+  }
+ ],
+ "index_from_records": {
+  "WB": {
+   "J": 1.448075,
+   "30 s": {
+    "segments": 320,
+    "rel_std": 0.05675,
+    "rel_mean": 0.99427
+   },
+   "60 s": {
+    "segments": 160,
+    "rel_std": 0.040302,
+    "rel_mean": 0.995072
+   },
+   "240 s": {
+    "segments": 40,
+    "rel_std": 0.018817,
+    "rel_mean": 0.99571
+   }
+  },
+  "F1": {
+   "J": 2.454327,
+   "30 s": {
+    "segments": 320,
+    "rel_std": 0.042633,
+    "rel_mean": 1.0017
+   },
+   "60 s": {
+    "segments": 160,
+    "rel_std": 0.030698,
+    "rel_mean": 1.002137
+   },
+   "240 s": {
+    "segments": 40,
+    "rel_std": 0.013087,
+    "rel_mean": 1.002521
    }
   }
  },
@@ -2498,5 +4271,5 @@
    "broadband_0p1g": 0.007328
   }
  },
- "runtime_s": 44.275494
+ "runtime_s": 254.249937
 }

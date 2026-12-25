@@ -169,6 +169,27 @@ def ambiguity_sine_gaussian(sig_total, sine_fraction, n_sines=1, samples=200000,
                          + 0.5 * erfc((np.pi / 2 + x) / (np.sqrt(2) * sg))))
 
 
+def corner_frequency(cls=CLS):
+    """Frequency (Hz) at which the dynamic errors of the classical channel (compensation error eta and timing
+    skew dt) overtake its scale-factor error. Well below f_c, 1 - H_c = j 2 zeta_c f / f_c."""
+    return cls['eps_sf'] / (2 * cls['zc'] * cls['eta'] / cls['fc'] + 2 * np.pi * cls['dt'])
+
+
+def station_index(psd, f, sigw, axis=2, fn=None, zi=0.2, cls=CLS):
+    """Weighted RMS specific force J (m/s^2) of a station: the sensitive axis counted as acceleration below the
+    corner frequency and as jerk above it, plus the cross axes through the misalignment."""
+    S = psd * sigw ** 2
+    cross = [a for a in (0, 1, 2) if a != axis]
+    w = (1 + (f / corner_frequency(cls)) ** 2) * S[:, axis] \
+        + (cls['delta'] / cls['eps_sf']) ** 2 * (S[:, cross[0]] + S[:, cross[1]])
+    return float(np.sqrt(np.trapezoid(np.abs(isolator(f, fn, zi)) ** 2 * w, f)))
+
+
+def tmax_from_index(J, cls=CLS):
+    """Closed-form estimate of the usable interrogation time from a weighted RMS specific force."""
+    return float(np.sqrt(SIG_LIMIT / (K_EFF * cls['eps_sf'] * J)))
+
+
 def metrics(psd, f, T, sigw, axis=2, fn=None, zi=0.2, cls=CLS, bb=0.1, tiptilt=None, tones=None,
             tone_case='worst'):
     """Residual phase, ambiguity probability and mean rotation contrast for one interrogation time."""

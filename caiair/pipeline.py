@@ -3,11 +3,13 @@ import json
 import time
 
 import numpy as np
+from scipy.stats import spearmanr
 
 from . import airframe as af
 from . import cai
 from . import gust
 from . import navigation as nav
+from . import timedomain as td
 from .beam import beam_check
 
 FGRID = np.logspace(np.log10(0.005), np.log10(100.0), 2400)
@@ -22,17 +24,28 @@ NOMINAL = dict(fn=10.0, tiptilt=0.05)
 TONE_RPM = np.linspace(af.G19['prop_rpm'][0], af.G19['prop_rpm'][1], 61)    # 2.5 rpm steps
 TONE_LEVELS = {'MIL-STD-810H': 1.0, 'quarter': 0.25}                         # factor on tone amplitude
 TONE_ZONE = 'aft of propeller'                                               # Table 514.8C-XIII row
-FN_MAP = np.logspace(np.log10(2), 2, 30)          # isolator frequencies of Fig. 6(b) and 6(c)
-FN_1P = np.logspace(np.log10(2), 2, 120)          # finer grid for the 1P tolerance, Fig. 6(d)
+FN_MAP = np.logspace(np.log10(2), 2, 30)          # isolator frequencies of Fig. 9(b) and 9(c)
+FN_1P = np.logspace(np.log10(2), 2, 120)          # finer grid for the 1P tolerance, Fig. 9(d)
 FLIGHT_BANDS = {'full': (None, None), '0.2-20 Hz': (0.2, 20.0), 'below 1 Hz': (None, 1.0),
                 'below 5 Hz': (None, 5.0)}
-# Published flight values compared in Section III (m/s^2).
+# Published flight values (m/s^2).
 # Studinger et al. (2008), Geophysics 73(6), Table 1 (p. I56): RMS vertical acceleration of each pass,
 # from DGPS at 2 Hz, Twin Otter over the Rocky Mountains; smallest and largest of the 20 passes.
 # Bidel et al. (2020), J. Geod. 94:20, Sec. 3 (arXiv:1910.06666v1): vertical acceleration excursions in
 # the sensor head, sampled at 10 Hz, below 0.3 in quiet air and up to 10 in turbulence.
 FLIGHT_DATA = dict(studinger_rms_range=(0.06, 0.70), bidel_quiet_excursion=0.3,
                    bidel_turbulent_excursion=10.0)
+
+
+# Bidel et al. (2026), arXiv:2612.30802, Table II: RMS difference (rad) between the measured phase of a hybrid
+# interferometer and its classical estimate on a motion simulator, {(isolated, T in ms): rad}, and the percentage
+# of cycles kept by their contrast cut. The isolation platform has a vertical natural frequency of 6.5 Hz.
+SIMULATOR = dict(fn=6.5,
+                 static={(0, 10): 0.058, (0, 20): 0.072, (1, 10): 0.056, (1, 20): 0.072},
+                 airborne={(0, 10): 0.246, (0, 20): 0.315, (1, 10): 0.121, (1, 20): 0.152},
+                 marine={(0, 10): 0.268, (0, 20): 0.369, (1, 10): 0.113, (1, 20): 0.119},
+                 kept=dict(airborne={(0, 10): 99.6, (0, 20): 67.6, (1, 10): 90.9, (1, 20): 16.4},
+                           marine={(0, 10): 45.7, (0, 20): 2.1, (1, 10): 38.9, (1, 20): 1.1}))
 
 
 def _log(verbose, msg):
@@ -224,7 +237,68 @@ def flight_comparison(models, PSD, F):
     return out
 
 
-def compute(verbose=True, monte_carlo_runs=200):
+def simulator_comparison(psd, F, zi=0.2):
+    """Isolator model against the motion-simulator data. The two rows without isolation fix the size of the
+    low-frequency (gust-type) and broadband parts of the residual; the rows with isolation are then predicted."""
+    def parts(T, fn, z):
+        t = cai.residual_terms(psd, F, T, sigw=1.0, fn=fn, zi=z, bb_grms=0.1)
+        low = t['gust: scale factor'] + t['gust: misalignment'] + t['gust: dynamic mismatch']
+        return low, t['broadband vibration']
+    out = {}
+    M = np.array([parts(10e-3, None, zi), parts(20e-3, None, zi)])
+    for case in ('airborne', 'marine'):
+        meas, st = SIMULATOR[case], SIMULATOR['static']
+        a, b = np.linalg.solve(M, [meas[(0, T)] ** 2 - st[(0, T)] ** 2 for T in (10, 20)])
+        row = dict(low_part_T10=float(np.sqrt(a * M[0, 0])), broadband_part_T10=float(np.sqrt(b * M[0, 1])))
+        for z in (0.1, 0.2, 0.3):
+            for T in (10, 20):
+                lo, bb = parts(T * 1e-3, SIMULATOR['fn'], z)
+                row[f'predicted_isolated_T{T}_zeta{z:g}'] = float(np.sqrt(a * lo + b * bb + st[(1, T)] ** 2))
+        for T in (10, 20):
+            row[f'measured_isolated_T{T}'] = meas[(1, T)]
+            row[f'measured_rigid_T{T}'] = meas[(0, T)]
+        out[case] = row
+    return out
+
+
+def index_study(PSD, F):
+    """Weighted station index J and its closed-form interrogation time against the full calculation."""
+    S, pts = dict(corner_frequency_hz=cai.corner_frequency()), []
+    vk = PSD['von_karman']
+    cases = {'nominal': {}, **{f'isolator {f:g} Hz': dict(fn=float(f)) for f in (3, 5, 7, 15, 20)},
+             'rigid mount, 0.1 g': dict(fn=None), 'rigid mount, 0.01 g': dict(fn=None, bb=0.01),
+             'eps = delta = 1e-4': dict(cls=dict(cai.CLS, eps_sf=1e-4, delta=1e-4)),
+             'eps = delta = 1e-3': dict(cls=dict(cai.CLS, eps_sf=1e-3, delta=1e-3)),
+             'eta = 1 %': dict(cls=dict(cai.CLS, eta=0.01)), 'eta = 4 %': dict(cls=dict(cai.CLS, eta=0.04)),
+             'noise 1 ug': dict(cls=dict(cai.CLS, noise_ug=1.0)), 'noise 5 ug': dict(cls=dict(cai.CLS, noise_ug=5.0)),
+             'von Karman': dict(spec='vk'), 'fore-aft axis': dict(axis=0),
+             'sigma_w = 1 m/s': dict(sigw=1.0), 'sigma_w = 4 m/s': dict(sigw=4.0)}
+    for lab, kw in cases.items():
+        fn, cls, axis = kw.get('fn', 10.0), kw.get('cls', cai.CLS), kw.get('axis', 2)
+        sw, bb = kw.get('sigw', 2.0), kw.get('bb', 0.1)
+        err, plain, ranks = [], [], {}
+        for name in af.STATION_ORDER:
+            Ts, Js = [], []
+            for k in af.STATION_ORDER[name]:
+                p = vk[name][k] if kw.get('spec') else PSD[name]['flex'][k]
+                T = cai.tmax(p, F, sw, axis=axis, fn=fn, cls=cls, bb=bb, tiptilt=0.05)
+                J = cai.station_index(p, F, sw, axis=axis, fn=fn, cls=cls)
+                rms = float(gust.band_rms(p, F)[axis] * sw)
+                err.append(cai.tmax_from_index(J, cls) / T - 1)
+                plain.append(cai.tmax_from_index(rms, cls) / T - 1)
+                Ts.append(T)
+                Js.append(J)
+                if lab in ('nominal', 'sigma_w = 1 m/s', 'sigma_w = 4 m/s'):
+                    pts.append(dict(airframe=name, station=k, sigma_w=sw, T_ms=1e3 * T, J=J, rms=rms))
+            ranks[name] = float(spearmanr(Ts, -np.array(Js))[0])
+        S[lab] = dict(index_error_pct=[100 * min(err), 100 * max(err)],
+                      plain_rms_error_pct=[100 * min(plain), 100 * max(plain)], rank_correlation=ranks,
+                      corner_hz=cai.corner_frequency(cls))
+    S['points'] = pts
+    return S
+
+
+def compute(verbose=True, monte_carlo_runs=200, time_domain_records=100):
     t0 = time.time()
     F = FGRID
     R = dict(fgrid=F, sigw=SIGW, TT=TT)
@@ -418,6 +492,26 @@ def compute(verbose=True, monte_carlo_runs=200):
                 modes_hz=[float(f) for f in m.freqs[6:12]],
                 tmax_ms={k: 1e3 * cai.tmax(psd[k], F, 2.0, **NOMINAL) for k in af.STATION_ORDER[name]})
     _log(verbose, f"stiffness sensitivity done ({time.time() - t0:.0f} s)")
+
+    # von Karman instead of Dryden spectra, and modal damping of 1 % and 4 % instead of 2 %
+    PSD['von_karman'] = {n: gust.station_psd(m, F, spectrum=gust.von_karman) for n, m in models.items()}
+    S['spectrum_and_damping_ms'] = {}
+    for name, m in models.items():
+        var = dict(von_karman_flex=PSD['von_karman'][name],
+                   von_karman_rigid=gust.station_psd(m, F, rigid_only=True, spectrum=gust.von_karman),
+                   damping_1pct=gust.station_psd(m, F, zeta=0.01), damping_4pct=gust.station_psd(m, F, zeta=0.04))
+        S['spectrum_and_damping_ms'][name] = {
+            k: {lab: 1e3 * cai.tmax(p[k], F, 2.0, **NOMINAL) for lab, p in var.items()} for k in af.STATION_ORDER[name]}
+        gust.prepare(m)
+    S['station_index'] = index_study(PSD, F)
+    S['motion_simulator'] = simulator_comparison(PSD['G19']['flex']['WB'], F)
+    _log(verbose, f"spectrum, damping and station index done ({time.time() - t0:.0f} s)")
+
+    if time_domain_records:
+        S['time_domain'] = td.check(PSD, F, records=time_domain_records)
+        R['histories'] = td.histories(models)
+        S['index_from_records'] = td.index_from_records(models['G19'], PSD['G19']['flex'], F)
+        _log(verbose, f"time-domain check done ({time.time() - t0:.0f} s)")
 
     # relative displacement across the isolator (sway space)
     S['isolator_sway_mm'] = {}
